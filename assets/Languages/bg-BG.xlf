@@ -17,7 +17,7 @@
 				</trans-unit>
 				<trans-unit id="last_updated">
 					<source>2026-04-18</source>
-					<target state="translated">31.12.2026</target>
+					<target state="translated">01.01.2027</target>
 				</trans-unit>
 			</group>
 			<group id="openbve">
@@ -1590,15 +1590,15 @@
 					</trans-unit>
 					<trans-unit id="shadows_cascades_2">
 						<source>2 Cascades (Fastest)</source>
-						<target state="translated">2 (Най-бързо)</target>
+						<target state="translated">2 (най-бързо)</target>
 					</trans-unit>
 					<trans-unit id="shadows_cascades_3">
 						<source>3 Cascades (Balanced)</source>
-						<target state="translated">3 (Балансирано)</target>
+						<target state="translated">3 (балансирано)</target>
 					</trans-unit>
 					<trans-unit id="shadows_cascades_4">
 						<source>4 Cascades (Best Quality)</source>
-						<target state="translated">4 (Най-добро качество)</target>
+						<target state="translated">4 (най-добро качество)</target>
 					</trans-unit>
 					<trans-unit id="shadows_strength">
 						<source>Shadow Strength:</source>
@@ -2126,7 +2126,7 @@
 					</trans-unit>
 					<trans-unit id="signal_stop">
 						<source>You have passed a stop signal. Please apply the emergency brakes immediately and come to a complete hold.</source>
-						<target state="translated">Подминахте забранителен сигнал. Моля, задействайте незабавно екстрената спирачка и спрете до пълен покой.</target>
+						<target state="translated">Подминахте забранителен сигнал. Моля, задействайте незабавно екстрената спирачка и спрете.</target>
 					</trans-unit>
 					<trans-unit id="signal_overspeed">
 						<source>The signal indicates a speed limit of [limit] [unit]. You are currently traveling at [speed] [unit]. Please slow down.</source>
@@ -2198,11 +2198,11 @@
 					</trans-unit>
 					<trans-unit id="station_correct">
 						<source>Please correct your stop position.</source>
-						<target state="translated">Моля, коригирайте позицията на спиране.</target>
+						<target state="translated">Моля, коригирайте позицията си на спиране.</target>
 					</trans-unit>
 					<trans-unit id="station_depart_closedoors">
 						<source>Boarding complete. You may close the doors now.</source>
-						<target state="translated">Качването приключи. Вече можете да затворите вратите.</target>
+						<target state="translated">Качването приключи. Можете да затворите вратите.</target>
 					</trans-unit>
 					<trans-unit id="station_depart">
 						<source>Boarding complete.</source>
@@ -2214,7 +2214,7 @@
 					</trans-unit>
 					<trans-unit id="station_passed_boarding">
 						<source>You have passed [name] while still boarding. Please come to a complete hold immediately.</source>
-						<target state="translated">Подминахте [name] по време на качването. Моля, спрете незабавно до пълен покой.</target>
+						<target state="translated">Подминахте [name] по време на качването. Моля, спрете незабавно.</target>
 					</trans-unit>
 					<trans-unit id="train_currentspeed">
 						<source>The train's current speed is [speed]</source>
@@ -2590,7 +2590,7 @@
 					</trans-unit>
 					<trans-unit id="atcpower">
 						<source>ATC POWER</source>
-						<target state="translated">ATC ВКЛ</target>
+						<target state="translated">ATC ЗАХР</target>
 					</trans-unit>
 					<trans-unit id="atcuse">
 						<source>ATC SRV</source>
@@ -3758,268 +3758,355 @@
 				<group id="denshadego">
 					<trans-unit id="config_title">
 						<source>Densha de GO! controller configuration</source>
+						<target state="translated">Конфигурация на контролера Densha de GO</target>
 					</trans-unit>
 					<trans-unit id="input_section">
 						<source>Device input</source>
+						<target state="translated">Вход от устройството</target>
 					</trans-unit>
 					<trans-unit id="label_brake">
 						<source>Brake: [notch]</source>
+						<target state="translated">Спирачка: [notch]</target>
 					</trans-unit>
 					<trans-unit id="label_power">
 						<source>Power: [notch]</source>
+						<target state="translated">Тяга: [notch]</target>
 					</trans-unit>
 					<trans-unit id="label_reverser">
 						<source>Reverser: [notch]</source>
+						<target state="translated">Реверс: [notch]</target>
 					</trans-unit>
 					<trans-unit id="calibration_button">
 						<source>Start calibration</source>
+						<target state="translated">Калибриране</target>
 					</trans-unit>
 					<trans-unit id="device">
 						<source>Device:</source>
+						<target state="translated">Устройство:</target>
 					</trans-unit>
 					<trans-unit id="button_section">
 						<source>Button mapping</source>
+						<target state="translated">Назначаване на бутоните</target>
 					</trans-unit>
 					<trans-unit id="command_none">
 						<source>None</source>
+						<target state="translated">Няма</target>
 					</trans-unit>
 					<trans-unit id="handle_section">
 						<source>Handle mapping</source>
+						<target state="translated">Назначаване на ръкохватките</target>
 					</trans-unit>
 					<trans-unit id="option_convert">
 						<source>Convert notches</source>
+						<target state="translated">Преобразуване на степените</target>
 					</trans-unit>
 					<trans-unit id="option_keep_minmax">
 						<source>Keep minimum and maximum</source>
+						<target state="translated">Запазване на минимума и максимума</target>
 					</trans-unit>
 					<trans-unit id="option_holdbrake">
 						<source>Map hold brake to B1</source>
+						<target state="translated">Назначаване на задържащата спирачка към B1</target>
 					</trans-unit>
 					<trans-unit id="save_button">
 						<source>Save</source>
+						<target state="translated">Запазване</target>
 					</trans-unit>
 					<trans-unit id="cancel_button">
 						<source>Cancel</source>
+						<target state="translated">Отказ</target>
 					</trans-unit>
 					<trans-unit id="calibrate_button">
 						<source>Hold the [button] button in the controller and press OK.</source>
+						<target state="translated">Задръжте бутона [button] на контролера и натиснете OK.</target>
 					</trans-unit>
 					<trans-unit id="calibrate_brake">
 						<source>Move the brake handle to [notch] and press OK.</source>
+						<target state="translated">Преместете ръкохватката на спирачката на [notch] и натиснете OK.</target>
 					</trans-unit>
 					<trans-unit id="calibrate_power">
 						<source>Move the power handle to [notch] and press OK.</source>
+						<target state="translated">Преместете ръкохватката на тягата на [notch] и натиснете OK.</target>
 					</trans-unit>
 					<trans-unit id="label_up">
 						<source>UP</source>
+						<target state="translated">НАГОРЕ</target>
 					</trans-unit>
 					<trans-unit id="label_down">
 						<source>DOWN</source>
+						<target state="translated">НАДОЛУ</target>
 					</trans-unit>
 					<trans-unit id="label_left">
 						<source>LEFT</source>
+						<target state="translated">НАЛЯВО</target>
 					</trans-unit>
 					<trans-unit id="label_right">
 						<source>RIGHT</source>
+						<target state="translated">НАДЯСНО</target>
 					</trans-unit>
 					<trans-unit id="label_pedal">
 						<source>PEDAL</source>
+						<target state="translated">ПЕДАЛ</target>
 					</trans-unit>
 					<trans-unit id="label_ldoor">
 						<source>L DOOR</source>
+						<target state="translated">Л ВРАТИ</target>
 					</trans-unit>
 					<trans-unit id="label_rdoor">
 						<source>R DOOR</source>
+						<target state="translated">Д ВРАТИ</target>
 					</trans-unit>
 					<trans-unit id="label_a2">
 						<source>A2</source>
+						<target state="translated">A2</target>
 					</trans-unit>
 					<trans-unit id="label_ats">
 						<source>ATS</source>
+						<target state="translated">ATS</target>
 					</trans-unit>
 					<trans-unit id="linkLabel_driver">
 						<source>My controller is not detected or does not work properly</source>
+						<target state="translated">Моят контролер не е открит или не работи правилно</target>
 					</trans-unit>
 					<trans-unit id="help_title">
 						<source>Help</source>
+						<target state="translated">Помощ</target>
 					</trans-unit>
 					<trans-unit id="help_controller1_label">
 						<source>My controller is not working correctly</source>
+						<target state="translated">Моят контролер не работи правилно</target>
 					</trans-unit>
 					<trans-unit id="help_controller2_label">
 						<source>My PS2 controller is not detected</source>
+						<target state="translated">Моят PS2 контролер не е открит</target>
 					</trans-unit>
 					<trans-unit id="help_windows_label">
 						<source>Windows</source>
+						<target state="translated">Windows</target>
 					</trans-unit>
 					<trans-unit id="help_linux_label">
 						<source>Linux</source>
+						<target state="translated">Linux</target>
 					</trans-unit>
 					<trans-unit id="help_controller1_textbox">
 						<source>If your non-USB controller is not providing correct input:\r\n\r\n1. Ensure the USB adapter is working. Ideally, the adapter should map the direction buttons from a standard controller to separate buttons to avoid compatibility issues.\r\n2. Calibrate the controller from the configuration window, if necessary.</source>
+						<target state="translated">Ако вашият контролер, който не е с USB, не подава правилни сигнали:\r\n\r\n1. Уверете се, че USB адаптерът работи. В идеалния случай адаптерът трябва да назначава бутоните за посока от стандартен контролер като отделни бутони, за да се избегнат проблеми със съвместимостта.\r\n2. При необходимост калибрирайте контролера от прозореца за конфигурация.</target>
 					</trans-unit>
 					<trans-unit id="help_controller2_textbox">
 						<source>If your PS2 controller does not appear in the list, follow these steps:</source>
+						<target state="translated">Ако вашият PS2 контролер не се показва в списъка, следвайте тези стъпки:</target>
 					</trans-unit>
 					<trans-unit id="help_windows_textbox">
 						<source>1. Extract the Windows drivers.\r\n2. Download and run Zadig.\r\n3. Load the appropriate CFG file for your device ("Device &gt; Load Preset Device").\r\n4. Press "Install Driver" and wait for installation to complete.</source>
+						<target state="translated">1. Разархивирайте драйверите за Windows.\r\n2. Изтеглете и стартирайте Zadig.\r\n3. Заредете съответния CFG файл за вашето устройство („Device &gt; Load Preset Device“).\r\n4. Натиснете „Install Driver“ и изчакайте инсталацията да завърши.</target>
 					</trans-unit>
 					<trans-unit id="help_libusb_symlink">
 						<source>LibUsb appears to be either missing, or has not been correctly symlinked for runtime loading.\r\nPlease follow the following instructions:\r\n\r\n1. Check that the "libusb-1.0" package is installed.\r\n2. Find the location of "libusb-1.0.so.0" - On recent Ubuntu and Debian versions, this is likely to be "/lib/x86_64-linux-gnu/"\r\n3. Open the directory in the terminal.\r\n4. Check this location to see if "libusb-1.0.so" exists.\r\n5. If the file does not exist, we must create the appropriate symlink by executing the following command from this terminal: "sudo ln -s libusb-1.0.so.0 libusb-1.0.so"</source>
+						<target state="translated">Изглежда, че LibUsb липсва или не е правилно свързан чрез символна връзка за зареждане по време на изпълнение.\r\nМоля, следвайте тези инструкции:\r\n\r\n1. Проверете дали пакетът „libusb-1.0“ е инсталиран.\r\n2. Намерете местоположението на „libusb-1.0.so.0“ – при по-новите версии на Ubuntu и Debian вероятно е „/lib/x86_64-linux-gnu/“\r\n3. Отворете директорията в терминала.\r\n4. Проверете дали на това място съществува „libusb-1.0.so“.\r\n5. Ако файлът не съществува, трябва да създадете съответната символна връзка, като изпълните следната команда в терминала: „sudo ln -s libusb-1.0.so.0 libusb-1.0.so“</target>
 					</trans-unit>
 					<trans-unit id="help_linux_textbox">
 						<source>1. Extract the Linux udev file.\r\n2. Copy the file to "/etc/udev/rules.d/" (root permissions required).\r\n3. Reboot or reload udev rules manually.</source>
+						<target state="translated">1. Разархивирайте udev файла за Linux.\r\n2. Копирайте файла в „/etc/udev/rules.d/“ (изискват се администраторски права).\r\n3. Рестартирайте системата или презаредете udev правилата ръчно.</target>
 					</trans-unit>
 					<trans-unit id="help_zadig_button">
 						<source>Get Zadig</source>
+						<target state="translated">Изтегляне на Zadig</target>
 					</trans-unit>
 					<trans-unit id="help_windows_button">
 						<source>Extract files (Windows)</source>
+						<target state="translated">Разархивиране (Windows)</target>
 					</trans-unit>
 					<trans-unit id="help_linux_button">
 						<source>Extract files (Linux)</source>
+						<target state="translated">Разархивиране (Linux)</target>
 					</trans-unit>
 					<trans-unit id="help_ok_button">
 						<source>OK</source>
+						<target state="translated">ОК</target>
 					</trans-unit>
 				</group>
 				<group id="kato">
 					<trans-unit id="config_title">
 						<source>KATO controller configuration</source>
+						<target state="translated">Конфигурация на контролера KATO</target>
 					</trans-unit>
 					<trans-unit id="input_section">
 						<source>Device input</source>
+						<target state="translated">Вход от устройството</target>
 					</trans-unit>
 					<trans-unit id="label_brake">
 						<source>Brake: [notch]</source>
+						<target state="translated">Спирачка: [notch]</target>
 					</trans-unit>
 					<trans-unit id="label_power">
 						<source>Power: [notch]</source>
+						<target state="translated">Тяга: [notch]</target>
 					</trans-unit>
 					<trans-unit id="label_reverser">
 						<source>Reverser: [notch]</source>
+						<target state="translated">Реверс: [notch]</target>
 					</trans-unit>
 					<trans-unit id="device">
 						<source>Device:</source>
+						<target state="translated">Устройство:</target>
 					</trans-unit>
 					<trans-unit id="handle_section">
 						<source>Handle mapping</source>
+						<target state="translated">Назначаване на ръкохватките</target>
 					</trans-unit>
 					<trans-unit id="option_convert">
 						<source>Convert notches</source>
+						<target state="translated">Преобразуване на степените</target>
 					</trans-unit>
 					<trans-unit id="option_keep_minmax">
 						<source>Keep minimum and maximum</source>
+						<target state="translated">Запазване на минимума и максимума</target>
 					</trans-unit>
 					<trans-unit id="option_holdbrake">
 						<source>Map hold brake to B1</source>
+						<target state="translated">Назначаване на задържащата спирачка към B1</target>
 					</trans-unit>
 					<trans-unit id="save_button">
 						<source>Save</source>
+						<target state="translated">Запазване</target>
 					</trans-unit>
 					<trans-unit id="cancel_button">
 						<source>Cancel</source>
+						<target state="translated">Отказ</target>
 					</trans-unit>
 				</group>
 				<group id="zuiki">
 					<trans-unit id="config_title">
 						<source>ZUIKI controller configuration</source>
+						<target state="translated">Конфигурация на контролера ZUIKI</target>
 					</trans-unit>
 					<trans-unit id="input_section">
 						<source>Handle input</source>
+						<target state="translated">Вход от ръкохватката</target>
 					</trans-unit>
 					<trans-unit id="label_brake">
 						<source>Brake: [notch]</source>
+						<target state="translated">Спирачка: [notch]</target>
 					</trans-unit>
 					<trans-unit id="label_power">
 						<source>Power: [notch]</source>
+						<target state="translated">Тяга: [notch]</target>
 					</trans-unit>
 					<trans-unit id="label_reverser">
 						<source>Reverser: [notch]</source>
+						<target state="translated">Реверс: [notch]</target>
 					</trans-unit>
 					<trans-unit id="device">
 						<source>Device:</source>
+						<target state="translated">Устройство:</target>
 					</trans-unit>
 					<trans-unit id="button_section">
 						<source>Button mapping</source>
+						<target state="translated">Назначаване на бутоните</target>
 					</trans-unit>
 					<trans-unit id="command_none">
 						<source>None</source>
+						<target state="translated">Няма</target>
 					</trans-unit>
 					<trans-unit id="handle_section">
 						<source>Handle mapping</source>
+						<target state="translated">Назначаване на ръкохватките</target>
 					</trans-unit>
 					<trans-unit id="option_convert">
 						<source>Convert notches</source>
+						<target state="translated">Преобразуване на степените</target>
 					</trans-unit>
 					<trans-unit id="option_keep_minmax">
 						<source>Keep minimum and maximum</source>
+						<target state="translated">Запазване на минимума и максимума</target>
 					</trans-unit>
 					<trans-unit id="option_holdbrake">
 						<source>Map hold brake to B1</source>
+						<target state="translated">Назначаване на задържащата спирачка към B1</target>
 					</trans-unit>
 					<trans-unit id="label_up">
 						<source>Up</source>
+						<target state="translated">Нагоре</target>
 					</trans-unit>
 					<trans-unit id="label_down">
 						<source>Down</source>
+						<target state="translated">Надолу</target>
 					</trans-unit>
 					<trans-unit id="label_left">
 						<source>Left</source>
+						<target state="translated">Наляво</target>
 					</trans-unit>
 					<trans-unit id="label_right">
 						<source>Right</source>
+						<target state="translated">Надясно</target>
 					</trans-unit>
 					<trans-unit id="label_screenshot">
 						<source>Screenshot</source>
+						<target state="translated">Снимка</target>
 					</trans-unit>
 					<trans-unit id="label_home">
 						<source>Home</source>
+						<target state="translated">Начало</target>
 					</trans-unit>
 					<trans-unit id="label_square">
 						<source>Square</source>
+						<target state="translated">Квадрат</target>
 					</trans-unit>
 					<trans-unit id="label_ats">
 						<source>ATS</source>
+						<target state="translated">ATS</target>
 					</trans-unit>
 					<trans-unit id="label_pantograph">
 						<source>Pantograph</source>
+						<target state="translated">Пантограф</target>
 					</trans-unit>
 					<trans-unit id="label_eb_reset">
 						<source>EB Reset</source>
+						<target state="translated">Нулиране на ЕКСТР</target>
 					</trans-unit>
 					<trans-unit id="label_hill_start">
 						<source>Hill Start</source>
+						<target state="translated">Потегляне по наклон</target>
 					</trans-unit>
 					<trans-unit id="label_horn">
 						<source>Horn</source>
+						<target state="translated">Свирка</target>
 					</trans-unit>
 					<trans-unit id="label_pedal_l">
 						<source>Pedal L</source>
+						<target state="translated">Педал Л</target>
 					</trans-unit>
 					<trans-unit id="label_pedal_s">
 						<source>Pedal S</source>
+						<target state="translated">Педал С</target>
 					</trans-unit>
 					<trans-unit id="lamp_link">
 						<source>The lamps are not working</source>
+						<target state="translated">Лампите не работят</target>
 					</trans-unit>
 					<trans-unit id="save_button">
 						<source>Save</source>
+						<target state="translated">Запазване</target>
 					</trans-unit>
 					<trans-unit id="cancel_button">
 						<source>Cancel</source>
+						<target state="translated">Отказ</target>
 					</trans-unit>
 					<trans-unit id="help_title">
 						<source>Help</source>
+						<target state="translated">Помощ</target>
 					</trans-unit>
 					<trans-unit id="help_textbox">
 						<source>If the lamps are not working, it is possible that your user does not have HIDRAW access to the controller. Follow these steps:\r\n\r\n1. Extract the udev file.\r\n2. Copy the file to "/etc/udev/rules.d/" (root permissions required).\r\n3. Reboot or reload udev rules manually.</source>
+						<target state="translated">Ако лампите не работят, възможно е вашият потребител да няма HIDRAW достъп до контролера. Следвайте тези стъпки:\r\n\r\n1. Разархивирайте udev файла.\r\n2. Копирайте файла в „/etc/udev/rules.d/“ (изискват се администраторски права).\r\n3. Рестартирайте системата или презаредете udev правилата ръчно.</target>
 					</trans-unit>
 					<trans-unit id="help_extract_button">
 						<source>Extract files</source>
+						<target state="translated">Разархивиране</target>
 					</trans-unit>
 					<trans-unit id="help_ok_button">
 						<source>OK</source>
+						<target state="translated">ОК</target>
 					</trans-unit>
 				</group>
 			</group>
@@ -4027,465 +4114,611 @@
 				<group id="general">
 					<trans-unit id="new">
 						<source>New</source>
+						<target state="translated">Нов</target>
 					</trans-unit>
 					<trans-unit id="open">
 						<source>Open...</source>
+						<target state="translated">Отваряне...</target>
 					</trans-unit>
 					<trans-unit id="save">
 						<source>Save</source>
+						<target state="translated">Запазване</target>
 					</trans-unit>
 					<trans-unit id="save_as">
 						<source>Save as...</source>
+						<target state="translated">Запазване като...</target>
 					</trans-unit>
 					<trans-unit id="close">
 						<source>Close</source>
+						<target state="translated">Затваряне</target>
 					</trans-unit>
 					<trans-unit id="new_message">
 						<source>Do you want to save data before creating a new train?</source>
+						<target state="translated">Искате ли да запазите данните преди да създадете нов влак?</target>
 					</trans-unit>
 					<trans-unit id="open_message">
 						<source>Do you want to save data before opening another train?</source>
+						<target state="translated">Искате ли да запазите данните преди да отворите друг влак?</target>
 					</trans-unit>
 					<trans-unit id="close_message">
 						<source>Do you want to save data before closing?</source>
+						<target state="translated">Искате ли да запазите данните преди да излезете?</target>
 					</trans-unit>
 					<trans-unit id="properties_one">
 						<source>Properties (1)</source>
+						<target state="translated">Свойства (1)</target>
 					</trans-unit>
 					<trans-unit id="properties_two">
 						<source>Properties (2)</source>
+						<target state="translated">Свойства (2)</target>
 					</trans-unit>
 				</group>
 				<group id="performance">
 					<trans-unit id="performance">
 						<source>Performance</source>
+						<target state="translated">Динамика</target>
 					</trans-unit>
 					<trans-unit id="deceleration">
 						<source>Deceleration:</source>
+						<target state="translated">Закъснение:</target>
 					</trans-unit>
 					<trans-unit id="static_friction">
 						<source>CoefficientOfStaticFriction:</source>
+						<target state="translated">Коефициент на сцепление:</target>
 					</trans-unit>
 					<trans-unit id="rolling_resistance">
 						<source>CoefficientOfRollingResistance:</source>
+						<target state="translated">Съпротивление при търкаляне:</target>
 					</trans-unit>
 					<trans-unit id="aerodynamic_drag">
 						<source>AerodynamicDragCoefficient:</source>
+						<target state="translated">Въздушно съпротивление:</target>
 					</trans-unit>
 				</group>
 				<group id="delay">
 					<trans-unit id="delay">
 						<source>Delay</source>
+						<target state="translated">Времезакъснение</target>
 					</trans-unit>
 					<trans-unit id="power_up">
 						<source>DelayPowerUp</source>
+						<target state="translated">Увеличаване на тягата</target>
 					</trans-unit>
 					<trans-unit id="power_down">
 						<source>DelayPowerDown</source>
+						<target state="translated">Намаляване на тягата</target>
 					</trans-unit>
 					<trans-unit id="brake_up">
 						<source>DelayBrakeUp</source>
+						<target state="translated">Задейств. спирачка</target>
 					</trans-unit>
 					<trans-unit id="brake_down">
 						<source>DelayBrakeDown</source>
+						<target state="translated">Отхлабв. спирачка</target>
 					</trans-unit>
 					<trans-unit id="set">
 						<source>Set</source>
+						<target state="translated">Задаване</target>
 					</trans-unit>
 					<trans-unit id="notch">
 						<source>Notch</source>
+						<target state="translated">Степен</target>
 					</trans-unit>
 					<trans-unit id="save">
 						<source>Save</source>
+						<target state="translated">Запазване</target>
 					</trans-unit>
 					<trans-unit id="cancel">
 						<source>Cancel</source>
+						<target state="translated">Отказ</target>
 					</trans-unit>
 				</group>
 				<group id="move">
 					<trans-unit id="move">
 						<source>Move</source>
+						<target state="translated">Ход</target>
 					</trans-unit>
 					<trans-unit id="jerk_power_up">
 						<source>JerkPowerUp:</source>
+						<target state="translated">Скок тяга нагоре:</target>
 					</trans-unit>
 					<trans-unit id="jerk_power_down">
 						<source>JerkPowerDown:</source>
+						<target state="translated">Скок тяга надолу:</target>
 					</trans-unit>
 					<trans-unit id="jerk_brake_up">
 						<source>JerkBrakeUp:</source>
+						<target state="translated">Скок спир. нагоре:</target>
 					</trans-unit>
 					<trans-unit id="jerk_brake_down">
 						<source>JerkBrakeDown:</source>
+						<target state="translated">Скок спир. надолу:</target>
 					</trans-unit>
 					<trans-unit id="brake_cylinder_up">
 						<source>BrakeCylinderUp:</source>
+						<target state="translated">Пълнене цилиндър:</target>
 					</trans-unit>
 					<trans-unit id="brake_cylinder_down">
 						<source>BrakeCylinderDown:</source>
+						<target state="translated">Изпразване цилиндър:</target>
 					</trans-unit>
 				</group>
 				<group id="brake">
 					<trans-unit id="brake">
 						<source>Brake</source>
+						<target state="translated">Спирачка</target>
 					</trans-unit>
 					<trans-unit id="type">
 						<source>BrakeType:</source>
+						<target state="translated">Тип:</target>
 					</trans-unit>
 					<trans-unit id="control_system">
 						<source>BrakeControlSystem:</source>
+						<target state="translated">Система за управление:</target>
 					</trans-unit>
 					<trans-unit id="control_speed">
 						<source>BrakeControlSpeed:</source>
+						<target state="translated">Скорост на управление:</target>
 					</trans-unit>
 					<trans-unit id="smee">
 						<source>Electromagnetic straight air brake</source>
+						<target state="translated">Електромагнитна праводействаща въздушна спирачка</target>
 					</trans-unit>
 					<trans-unit id="ecb">
 						<source>Electro-pneumatic air brake without brake pipe</source>
+						<target state="translated">Електропневматична спирачка без главен въздухопровод</target>
 					</trans-unit>
 					<trans-unit id="cl">
 						<source>Air brake with partial release feature</source>
+						<target state="translated">Въздушна спирачка със степенно отхлабване</target>
 					</trans-unit>
 					<trans-unit id="control_system_none">
 						<source>None</source>
+						<target state="translated">Няма</target>
 					</trans-unit>
 					<trans-unit id="lock_out_valve">
 						<source>Closing electromagnetic valve</source>
+						<target state="translated">Затварящ електромагнитен вентил</target>
 					</trans-unit>
 					<trans-unit id="delay_including_control">
 						<source>Delay-including control</source>
+						<target state="translated">Управление със закъснение</target>
 					</trans-unit>
 				</group>
 				<group id="pressure">
 					<trans-unit id="pressure">
 						<source>Pressure</source>
+						<target state="translated">Налягане</target>
 					</trans-unit>
 					<trans-unit id="brake_cylinder_service_max">
 						<source>BrakeCylinderServiceMaximumPressure:</source>
+						<target state="translated">Макс. служебно наляг. цилиндър:</target>
 					</trans-unit>
 					<trans-unit id="brake_cylinder_emergency_max">
 						<source>BrakeCylinderEmergencyMaximumPressure:</source>
+						<target state="translated">Макс. екстрено наляг. цилиндър:</target>
 					</trans-unit>
 					<trans-unit id="main_reservoir_min">
 						<source>MainReservoirMinimumPressure:</source>
+						<target state="translated">Мин. налягане гл. резервоар:</target>
 					</trans-unit>
 					<trans-unit id="main_reservoir_max">
 						<source>MainReservoirMaximumPressure:</source>
+						<target state="translated">Макс. налягане гл. резервоар:</target>
 					</trans-unit>
 					<trans-unit id="brake_pipe_normal">
 						<source>BrakePipeNormalPressure:</source>
+						<target state="translated">Норм. наляг. гл. въздухопровод:</target>
 					</trans-unit>
 				</group>
 				<group id="handle">
 					<trans-unit id="handle">
 						<source>Handle</source>
+						<target state="translated">Ръкохватка</target>
 					</trans-unit>
 					<trans-unit id="type">
 						<source>HandleType:</source>
+						<target state="translated">Тип:</target>
 					</trans-unit>
 					<trans-unit id="power_notches">
 						<source>PowerNotches:</source>
+						<target state="translated">Степени тяга:</target>
 					</trans-unit>
 					<trans-unit id="brake_notches">
 						<source>BrakeNotches:</source>
+						<target state="translated">Степени спирачка:</target>
 					</trans-unit>
 					<trans-unit id="driver_power_notches">
 						<source>DriverPowerNotches:</source>
+						<target state="translated">Степени тяга машинист:</target>
 					</trans-unit>
 					<trans-unit id="driver_brake_notches">
 						<source>DriverBrakeNotches:</source>
+						<target state="translated">Степени спирачка машинист:</target>
 					</trans-unit>
 					<trans-unit id="power_notch_reduce_steps">
 						<source>PowerNotchReduceSteps:</source>
+						<target state="translated">Стъпки намаляване тяга:</target>
 					</trans-unit>
 					<trans-unit id="separated">
 						<source>Separated</source>
+						<target state="translated">Отделна</target>
 					</trans-unit>
 					<trans-unit id="combined">
 						<source>Combined</source>
+						<target state="translated">Комбинирана</target>
 					</trans-unit>
 					<trans-unit id="separated_interlocked">
 						<source>Separated (Interlocked)</source>
+						<target state="translated">Разделена (с блокировка)</target>
 					</trans-unit>
 					<trans-unit id="separated_interlocked_reverser">
 						<source>Separated (Reverser Interlocked)</source>
+						<target state="translated">Разделена (с блокировка на реверса)</target>
 					</trans-unit>
 					<trans-unit id="brake_notches_error_message">
 						<source>BrakeNotches must be at least 1 if HoldBrake is set.</source>
+						<target state="translated">Броят степени на спирачката трябва да бъде поне 1, ако е зададена задържаща спирачка.</target>
 					</trans-unit>
 					<trans-unit id="driver_power_notches_error_message">
 						<source>DriverPowerNotches must be less than or equal to PowerNotches.</source>
+						<target state="translated">Степените на тяга на машиниста трябва да бъдат по-малко или равни на общия брой степени на тяга.</target>
 					</trans-unit>
 					<trans-unit id="driver_brake_notches_error_message">
 						<source>DriverBrakeNotches must be less than or equal to BrakeNotches.</source>
+						<target state="translated">Степените на спирачката на машиниста трябва да бъдат по-малко или равни на общия брой степени на спирачката.</target>
 					</trans-unit>
 				</group>
 				<group id="cab">
 					<trans-unit id="cab">
 						<source>Cab</source>
+						<target state="translated">Кабина</target>
 					</trans-unit>
 					<trans-unit id="driver_car">
 						<source>DriverCar:</source>
+						<target state="translated">Вагон с кабина:</target>
 					</trans-unit>
 					<trans-unit id="driver_car_error_message">
 						<source>DriverCar must be less than NumberOfMotorCars + NumberOfTrailerCars.</source>
+						<target state="translated">Номерът на вагона с кабина трябва да бъде по-малък от сбора на моторните и прикачните вагони.</target>
 					</trans-unit>
 				</group>
 				<group id="car">
 					<trans-unit id="car">
 						<source>Car</source>
+						<target state="translated">Вагон</target>
 					</trans-unit>
 					<trans-unit id="motor_car_mass">
 						<source>MotorCarMass:</source>
+						<target state="translated">Маса моторен вагон:</target>
 					</trans-unit>
 					<trans-unit id="number_of_motor_cars">
 						<source>NumberOfMotorCars:</source>
+						<target state="translated">Брой моторни вагони:</target>
 					</trans-unit>
 					<trans-unit id="trailer_car_mass">
 						<source>TrailerCarMass:</source>
+						<target state="translated">Маса прикачен вагон:</target>
 					</trans-unit>
 					<trans-unit id="number_of_trailer_cars">
 						<source>NumberOfTrailerCars:</source>
+						<target state="translated">Брой прикачени вагони:</target>
 					</trans-unit>
 					<trans-unit id="length_of_a_car">
 						<source>LengthOfACar:</source>
+						<target state="translated">Дължина вагон:</target>
 					</trans-unit>
 					<trans-unit id="front_car_is_motor_car">
 						<source>FrontCarIsMotorCar:</source>
+						<target state="translated">Челен моторен вагон:</target>
 					</trans-unit>
 					<trans-unit id="width_of_a_car">
 						<source>WidthOfACar:</source>
+						<target state="translated">Ширина вагон:</target>
 					</trans-unit>
 					<trans-unit id="height_of_a_car">
 						<source>HeightOfACar:</source>
+						<target state="translated">Височина вагон:</target>
 					</trans-unit>
 					<trans-unit id="center_of_gravity_height">
 						<source>CenterOfGravityHeight:</source>
+						<target state="translated">Височина център тежест:</target>
 					</trans-unit>
 					<trans-unit id="exposed_frontal_area">
 						<source>ExposedFrontalArea:</source>
+						<target state="translated">Открита челна площ:</target>
 					</trans-unit>
 					<trans-unit id="unexposed_frontal_area">
 						<source>UnexposedFrontalArea:</source>
+						<target state="translated">Закрита челна площ:</target>
 					</trans-unit>
 					<trans-unit id="number_of_trailer_cars_error_message">
 						<source>NumberOfTrailerCars must be at least 1 if FrontCarIsAMotorCar is not set.</source>
+						<target state="translated">Броят на прикачните вагони трябва да бъде поне 1, ако не е зададен челен моторен вагон.</target>
 					</trans-unit>
 				</group>
 				<group id="device">
 					<trans-unit id="device">
 						<source>Device</source>
+						<target state="translated">Устройства</target>
 					</trans-unit>
 					<trans-unit id="const_speed">
 						<source>ConstSpeed:</source>
+						<target state="translated">Постоянна скорост:</target>
 					</trans-unit>
 					<trans-unit id="hold_brake">
 						<source>HoldBrake:</source>
+						<target state="translated">Задържаща спирачка:</target>
 					</trans-unit>
 					<trans-unit id="readhesion_device">
 						<source>ReAdhesionDevice:</source>
+						<target state="translated">Противобоксуващо:</target>
 					</trans-unit>
 					<trans-unit id="pass_alarm">
 						<source>PassAlarm:</source>
+						<target state="translated">Пътническа аларма:</target>
 					</trans-unit>
 					<trans-unit id="door_open_mode">
 						<source>DoorOpenMode:</source>
+						<target state="translated">Отваряне врати:</target>
 					</trans-unit>
 					<trans-unit id="door_close_mode">
 						<source>DoorCloseMode:</source>
+						<target state="translated">Затваряне врати:</target>
 					</trans-unit>
 					<trans-unit id="door_width">
 						<source>DoorWidth:</source>
+						<target state="translated">Ширина врати:</target>
 					</trans-unit>
 					<trans-unit id="door_max_tolerance">
 						<source>DoorMaxTolerance:</source>
+						<target state="translated">Макс. допуск врати:</target>
 					</trans-unit>
 					<trans-unit id="none">
 						<source>None</source>
+						<target state="translated">Няма</target>
 					</trans-unit>
 					<trans-unit id="manual_switching">
 						<source>Manual switching</source>
+						<target state="translated">Ръчно превключване</target>
 					</trans-unit>
 					<trans-unit id="automatic_switching">
 						<source>Automatic switching</source>
+						<target state="translated">Автоматично превключване</target>
 					</trans-unit>
 					<trans-unit id="type_a">
 						<source>Type A (instant)</source>
+						<target state="translated">Тип A (моментално)</target>
 					</trans-unit>
 					<trans-unit id="type_b">
 						<source>Type B (slow)</source>
+						<target state="translated">Тип B (бавно)</target>
 					</trans-unit>
 					<trans-unit id="type_c">
 						<source>Type C (medium)</source>
+						<target state="translated">Тип C (средно)</target>
 					</trans-unit>
 					<trans-unit id="type_d">
 						<source>Type D (fast)</source>
+						<target state="translated">Тип D (бързо)</target>
 					</trans-unit>
 					<trans-unit id="single">
 						<source>Single</source>
+						<target state="translated">Еднократна</target>
 					</trans-unit>
 					<trans-unit id="looping">
 						<source>Looping</source>
+						<target state="translated">Непрекъсната</target>
 					</trans-unit>
 					<trans-unit id="semi_automatic">
 						<source>Semi-automatic</source>
+						<target state="translated">Полуавтоматично</target>
 					</trans-unit>
 					<trans-unit id="automatic">
 						<source>Automatic</source>
+						<target state="translated">Автоматично</target>
 					</trans-unit>
 					<trans-unit id="manual">
 						<source>Manual</source>
+						<target state="translated">Ръчно</target>
 					</trans-unit>
 				</group>
 				<group id="acceleration">
 					<trans-unit id="acceleration">
 						<source>Acceleration</source>
+						<target state="translated">Ускорение</target>
 					</trans-unit>
 					<trans-unit id="notch">
 						<source>Notch:</source>
+						<target state="translated">Степен:</target>
 					</trans-unit>
 					<trans-unit id="data">
 						<source>Data</source>
+						<target state="translated">Данни</target>
 					</trans-unit>
 					<trans-unit id="preview">
 						<source>Preview</source>
+						<target state="translated">Преглед</target>
 					</trans-unit>
 					<trans-unit id="subtract_deceleration">
 						<source>Subtract deceleration due to air and rolling resistance</source>
+						<target state="translated">Извади съпр. на въздуха и търкалянето</target>
 					</trans-unit>
 					<trans-unit id="max_x">
 						<source>Xmax:</source>
+						<target state="translated">X макс:</target>
 					</trans-unit>
 					<trans-unit id="max_y">
 						<source>Ymax:</source>
+						<target state="translated">Y макс:</target>
 					</trans-unit>
 				</group>
 				<group id="motor">
 					<trans-unit id="sound">
 						<source>Motor Sound</source>
+						<target state="translated">Звук на мотора</target>
 					</trans-unit>
 					<trans-unit id="edit">
 						<source>Edit mode</source>
+						<target state="translated">Редактиране</target>
 					</trans-unit>
 					<trans-unit id="sound_index">
 						<source>SoundIndex:</source>
+						<target state="translated">Индекс на звука:</target>
 					</trans-unit>
 					<trans-unit id="pitch">
 						<source>Pitch</source>
+						<target state="translated">Височина</target>
 					</trans-unit>
 					<trans-unit id="volume">
 						<source>Volume</source>
+						<target state="translated">Сила</target>
 					</trans-unit>
 					<trans-unit id="sound_none">
 						<source>None</source>
+						<target state="translated">Няма</target>
 					</trans-unit>
 					<trans-unit id="preview">
 						<source>Preview</source>
+						<target state="translated">Преглед</target>
 					</trans-unit>
 					<trans-unit id="y_pitch">
 						<source>Ypitch</source>
+						<target state="translated">Y височина</target>
 					</trans-unit>
 					<trans-unit id="y_volume">
 						<source>Yvolume</source>
+						<target state="translated">Y сила</target>
 					</trans-unit>
 					<trans-unit id="min_x">
 						<source>Xmin:</source>
+						<target state="translated">X мин:</target>
 					</trans-unit>
 					<trans-unit id="max_x">
 						<source>Xmax:</source>
+						<target state="translated">X макс:</target>
 					</trans-unit>
 					<trans-unit id="left">
 						<source>Left</source>
+						<target state="translated">Отляво</target>
 					</trans-unit>
 					<trans-unit id="right">
 						<source>Right</source>
+						<target state="translated">Отдясно</target>
 					</trans-unit>
 					<trans-unit id="in">
 						<source>In</source>
+						<target state="translated">Отвътре</target>
 					</trans-unit>
 					<trans-unit id="out">
 						<source>Out</source>
+						<target state="translated">Отвън</target>
 					</trans-unit>
 					<trans-unit id="max_y_pitch">
 						<source>YmaxPitch:</source>
+						<target state="translated">Y макс височина:</target>
 					</trans-unit>
 					<trans-unit id="max_y_volume">
 						<source>YmaxVolume:</source>
+						<target state="translated">Y макс сила:</target>
 					</trans-unit>
 				</group>
 				<group id="extended">
 					<trans-unit id="features">
 						<source>Extended Features</source>
+						<target state="translated">Разширени функции</target>
 					</trans-unit>
 					<trans-unit id="note">
 						<source>Please note: Features found on this page may require the following minimum version of OpenBVE:</source>
+						<target state="translated">Внимание: Функциите може да изискват следната минимална версия на OpenBVE:</target>
 					</trans-unit>
 					<trans-unit id="loco_brake">
 						<source>Locomotive Brake</source>
+						<target state="translated">Локомотивна спирачка</target>
 					</trans-unit>
 					<trans-unit id="loco_brake_system_type">
 						<source>BrakeType:</source>
+						<target state="translated">Тип:</target>
 					</trans-unit>
 					<trans-unit id="loco_brake_notches">
 						<source>Notches:</source>
+						<target state="translated">Степени:</target>
 					</trans-unit>
 					<trans-unit id="loco_brake_delay_up">
 						<source>DelayUp:</source>
+						<target state="translated">Задействане:</target>
 					</trans-unit>
 					<trans-unit id="loco_brake_delay_down">
 						<source>DelayDown:</source>
+						<target state="translated">Отхлабване:</target>
 					</trans-unit>
 					<trans-unit id="loco_brake_type">
 						<source>Type:</source>
+						<target state="translated">Тип:</target>
 					</trans-unit>
 					<trans-unit id="loco_brake_set">
 						<source>Set</source>
+						<target state="translated">Задаване</target>
 					</trans-unit>
 					<trans-unit id="loco_brake_none">
 						<source>Not fitted</source>
+						<target state="translated">Няма</target>
 					</trans-unit>
 					<trans-unit id="loco_brake_notched_air_brake">
 						<source>Notched air brake</source>
+						<target state="translated">Степенна въздушна спирачка</target>
 					</trans-unit>
 					<trans-unit id="loco_brake_cl">
 						<source>Air brake with partial release</source>
+						<target state="translated">Въздушна спирачка със степенно отхлабване</target>
 					</trans-unit>
 					<trans-unit id="loco_brake_combined">
 						<source>Combined</source>
+						<target state="translated">Комбинирана</target>
 					</trans-unit>
 					<trans-unit id="loco_brake_independant">
 						<source>Independent</source>
+						<target state="translated">Независима</target>
 					</trans-unit>
 					<trans-unit id="loco_brake_blocking">
 						<source>Blocking</source>
+						<target state="translated">Блокираща</target>
 					</trans-unit>
 					<trans-unit id="delay_loco_brake_up">
 						<source>DelayLocoBrakeUp</source>
+						<target state="translated">Задейств. лок. спирачка</target>
 					</trans-unit>
 					<trans-unit id="delay_loco_brake_down">
 						<source>DelayLocoBrakeDown</source>
+						<target state="translated">Отхлабв. лок. спирачка</target>
 					</trans-unit>
 					<trans-unit id="misc">
 						<source>Miscellaneous Features</source>
+						<target state="translated">Разни функции</target>
 					</trans-unit>
 					<trans-unit id="misc_eb">
 						<source>Handle behaviour on EB:</source>
+						<target state="translated">Ръкохватка при ЕКСТР:</target>
 					</trans-unit>
 					<trans-unit id="misc_eb_no">
 						<source>No Action</source>
+						<target state="translated">Без действие</target>
 					</trans-unit>
 					<trans-unit id="misc_eb_power">
 						<source>Return Power to neutral</source>
+						<target state="translated">Връща тягата в неутрално</target>
 					</trans-unit>
 					<trans-unit id="misc_eb_reverser">
 						<source>Return Reverser to neutral</source>
+						<target state="translated">Връща реверса в неутрално</target>
 					</trans-unit>
 					<trans-unit id="misc_eb_power_reverser">
 						<source>Return Power and Reverser to neutral</source>
+						<target state="translated">Връща тягата и реверса в неутрално</target>
 					</trans-unit>
 					<trans-unit id="language">
 						<source>Language</source>
+						<target state="translated">Език</target>
 					</trans-unit>
 				</group>
 			</group>
@@ -4494,96 +4727,124 @@
 					<group id="file">
 						<trans-unit id="name">
 							<source>File</source>
+							<target state="translated">Файл</target>
 						</trans-unit>
 						<trans-unit id="new">
 							<source>New</source>
+							<target state="translated">Нов</target>
 						</trans-unit>
 						<trans-unit id="open">
 							<source>Open...</source>
+							<target state="translated">Отваряне...</target>
 						</trans-unit>
 						<trans-unit id="save">
 							<source>Save</source>
+							<target state="translated">Запазване</target>
 						</trans-unit>
 						<trans-unit id="save_as">
 							<source>Save as...</source>
+							<target state="translated">Запазване като...</target>
 						</trans-unit>
 						<trans-unit id="import">
 							<source>Import...</source>
+							<target state="translated">Импорт...</target>
 						</trans-unit>
 						<trans-unit id="export">
 							<source>Export...</source>
+							<target state="translated">Експорт...</target>
 						</trans-unit>
 						<trans-unit id="exit">
 							<source>Exit</source>
+							<target state="translated">Изход</target>
 						</trans-unit>
 						<trans-unit id="wrongtype">
 							<source>You have attempted to open a train.\r\nThese cannot be opened directly-\r\nPlease use the import function to import this train into TrainEditor2.</source>
+							<target state="translated">Опитахте се да отворите влак.\r\nТе не могат да се отварят директно.\r\nМоля, използвайте функцията импорт, за да импортирате този влак в TrainEditor2.</target>
 						</trans-unit>
 					</group>
 					<group id="message">
 						<trans-unit id="new">
 							<source>Do you want to save the current file before creating a new one?</source>
+							<target state="translated">Искате ли да запазите текущия файл, преди да създадете нов?</target>
 						</trans-unit>
 						<trans-unit id="open">
 							<source>Do you want to save the current file before opening another file?</source>
+							<target state="translated">Искате ли да запазите текущия файл, преди да отворите друг файл?</target>
 						</trans-unit>
 						<trans-unit id="exit">
 							<source>Do you want to save the current file before closing?</source>
+							<target state="translated">Искате ли да запазите текущия файл, преди да излезете?</target>
 						</trans-unit>
 					</group>
 					<trans-unit id="language">
 						<source>Language</source>
+						<target state="translated">Език</target>
 					</trans-unit>
 				</group>
 				<group id="navigation">
 					<trans-unit id="up">
 						<source>Up</source>
+						<target state="translated">Нагоре</target>
 					</trans-unit>
 					<trans-unit id="down">
 						<source>Down</source>
+						<target state="translated">Надолу</target>
 					</trans-unit>
 					<trans-unit id="add">
 						<source>Add</source>
+						<target state="translated">Добави</target>
 					</trans-unit>
 					<trans-unit id="remove">
 						<source>Remove</source>
+						<target state="translated">Изтрий</target>
 					</trans-unit>
 					<trans-unit id="copy">
 						<source>Copy</source>
+						<target state="translated">Копирай</target>
 					</trans-unit>
 					<trans-unit id="set">
 						<source>Set...</source>
+						<target state="translated">Задаване...</target>
 					</trans-unit>
 					<trans-unit id="open">
 						<source>Open...</source>
+						<target state="translated">Отваряне...</target>
 					</trans-unit>
 				</group>
 				<group id="items">
 					<trans-unit id="filename">
 						<source>Filename</source>
+						<target state="translated">Име</target>
 					</trans-unit>
 					<trans-unit id="folder">
 						<source>Folder</source>
+						<target state="translated">Папка</target>
 					</trans-unit>
 					<trans-unit id="type">
 						<source>Type</source>
+						<target state="translated">Тип</target>
 					</trans-unit>
 					<trans-unit id="button_ok">
 						<source>OK</source>
+						<target state="translated">ОК</target>
 					</trans-unit>
 				</group>
 				<group id="tree_cars">
 					<trans-unit id="train">
 						<source>Train</source>
+						<target state="translated">Влак</target>
 					</trans-unit>
 					<trans-unit id="general">
 						<source>General</source>
+						<target state="translated">Общи</target>
 					</trans-unit>
 					<trans-unit id="cars">
 						<source>Cars</source>
+						<target state="translated">Вагони</target>
 					</trans-unit>
 					<trans-unit id="couplers">
 						<source>Couplers</source>
+						<target state="translated">Сцепове</target>
 					</trans-unit>
 				</group>
 				<group id="general_settings">
@@ -4591,200 +4852,259 @@
 						<group id="handle_type">
 							<trans-unit id="name">
 								<source>HandleType</source>
+								<target state="translated">Тип</target>
 							</trans-unit>
 							<trans-unit id="separated">
 								<source>Separated</source>
+								<target state="translated">Отделна</target>
 							</trans-unit>
 							<trans-unit id="combined">
 								<source>Combined</source>
+								<target state="translated">Комбинирана</target>
 							</trans-unit>
 							<trans-unit id="separated_interlocked">
 								<source>Separated (Interlocked)</source>
+								<target state="translated">Разделена (с блокировка)</target>
 							</trans-unit>
 							<trans-unit id="separated_interlocked_reverser">
 								<source>Separated (Reverser Interlocked)</source>
+								<target state="translated">Разделена (с блокировка на реверса)</target>
 							</trans-unit>
 						</group>
 						<group id="eb_handle_behaviour">
 							<trans-unit id="name">
 								<source>EbHandleBehaviour</source>
+								<target state="translated">При ЕКСТР</target>
 							</trans-unit>
 							<trans-unit id="no">
 								<source>No action</source>
+								<target state="translated">Без действие</target>
 							</trans-unit>
 							<trans-unit id="power">
 								<source>Return power to neutral</source>
+								<target state="translated">Връща тягата в неутрално</target>
 							</trans-unit>
 							<trans-unit id="reverser">
 								<source>Return reverser to neutral</source>
+								<target state="translated">Връща реверса в неутрално</target>
 							</trans-unit>
 							<trans-unit id="power_reverser">
 								<source>Return power and reverser to neutral</source>
+								<target state="translated">Връща тягата и реверса в неутрално</target>
 							</trans-unit>
 						</group>
 						<group id="loco_brake_handle_type">
 							<trans-unit id="name">
 								<source>LocoBrakeHandleType</source>
+								<target state="translated">Локомотивна спирачка</target>
 							</trans-unit>
 							<trans-unit id="combined">
 								<source>Combined</source>
+								<target state="translated">Комбинирана</target>
 							</trans-unit>
 							<trans-unit id="independent">
 								<source>Independent</source>
+								<target state="translated">Независима</target>
 							</trans-unit>
 							<trans-unit id="blocking">
 								<source>Blocking</source>
+								<target state="translated">Блокираща</target>
 							</trans-unit>
 						</group>
 						<trans-unit id="name">
 							<source>Handle</source>
+							<target state="translated">Ръкохватка</target>
 						</trans-unit>
 						<trans-unit id="power_notches">
 							<source>PowerNotches</source>
+							<target state="translated">Степени тяга</target>
 						</trans-unit>
 						<trans-unit id="brake_notches">
 							<source>BrakeNotches</source>
+							<target state="translated">Степени спирачка</target>
 						</trans-unit>
 						<trans-unit id="power_notch_reduce_steps">
 							<source>PowerNotchReduceSteps</source>
+							<target state="translated">Стъпки намаляване тяга</target>
 						</trans-unit>
 						<trans-unit id="driver_power_notches">
 							<source>DriverPowerNotches</source>
+							<target state="translated">Степени тяга машинист</target>
 						</trans-unit>
 						<trans-unit id="driver_brake_notches">
 							<source>DriverBrakeNotches</source>
+							<target state="translated">Степени спирачка машинист</target>
 						</trans-unit>
 						<trans-unit id="loco_brake_notches">
 							<source>LocoBrakeNotches</source>
+							<target state="translated">Степени спирачка локомотив</target>
 						</trans-unit>
 						<trans-unit id="brake_notches_error_message">
 							<source>BrakeNotches must be at least 1 if HoldBrake is set.</source>
+							<target state="translated">Броят степени на спирачката трябва да бъде поне 1, ако е зададена задържаща спирачка.</target>
 						</trans-unit>
 						<trans-unit id="driver_power_notches_error_message">
 							<source>DriverPowerNotches must be less than or equal to PowerNotches.</source>
+							<target state="translated">Степените на тяга на машиниста трябва да бъдат по-малко или равни на общия брой степени на тяга.</target>
 						</trans-unit>
 						<trans-unit id="driver_brake_notches_error_message">
 							<source>DriverBrakeNotches must be less than or equal to BrakeNotches.</source>
+							<target state="translated">Степените на спирачката на машиниста трябва да бъдат по-малко или равни на общия брой степени на спирачката.</target>
 						</trans-unit>
 					</group>
 					<group id="cab">
 						<trans-unit id="name">
 							<source>Cab</source>
+							<target state="translated">Кабина</target>
 						</trans-unit>
 						<trans-unit id="x">
 							<source>X</source>
+							<target state="translated">X</target>
 						</trans-unit>
 						<trans-unit id="y">
 							<source>Y</source>
+							<target state="translated">Y</target>
 						</trans-unit>
 						<trans-unit id="z">
 							<source>Z</source>
+							<target state="translated">Z</target>
 						</trans-unit>
 						<trans-unit id="driver_car">
 							<source>DriverCar</source>
+							<target state="translated">Вагон с кабина</target>
 						</trans-unit>
 					</group>
 					<group id="device">
 						<group id="ats">
 							<trans-unit id="name">
 								<source>Ats</source>
+								<target state="translated">ATS</target>
 							</trans-unit>
 							<trans-unit id="none">
 								<source>None</source>
+								<target state="translated">Няма</target>
 							</trans-unit>
 							<trans-unit id="ats_sn">
 								<source>ATS-SN</source>
+								<target state="translated">ATS-SN</target>
 							</trans-unit>
 							<trans-unit id="ats_sn_ats_p">
 								<source>ATS-SN / ATS-P</source>
+								<target state="translated">ATS-SN / ATS-P</target>
 							</trans-unit>
 						</group>
 						<group id="atc">
 							<trans-unit id="name">
 								<source>Atc</source>
+								<target state="translated">ATC</target>
 							</trans-unit>
 							<trans-unit id="none">
 								<source>None</source>
+								<target state="translated">Няма</target>
 							</trans-unit>
 							<trans-unit id="manual">
 								<source>Manual switching</source>
+								<target state="translated">Ръчно превключване</target>
 							</trans-unit>
 							<trans-unit id="automatic">
 								<source>Automatic switching</source>
+								<target state="translated">Автоматично превключване</target>
 							</trans-unit>
 						</group>
 						<group id="re_adhesion_device">
 							<trans-unit id="name">
 								<source>ReAdhesionDevice</source>
+								<target state="translated">Противобоксуващо</target>
 							</trans-unit>
 							<trans-unit id="none">
 								<source>None</source>
+								<target state="translated">Няма</target>
 							</trans-unit>
 							<trans-unit id="type_a">
 								<source>Type A (instant)</source>
+								<target state="translated">Тип A (моментално)</target>
 							</trans-unit>
 							<trans-unit id="type_b">
 								<source>Type B (slow)</source>
+								<target state="translated">Тип B (бавно)</target>
 							</trans-unit>
 							<trans-unit id="type_c">
 								<source>Type C (medium)</source>
+								<target state="translated">Тип C (средно)</target>
 							</trans-unit>
 							<trans-unit id="type_d">
 								<source>Type D (fast)</source>
+								<target state="translated">Тип D (бързо)</target>
 							</trans-unit>
 						</group>
 						<group id="pass_alarm">
 							<trans-unit id="name">
 								<source>PassAlarm</source>
+								<target state="translated">Пътническа аларма</target>
 							</trans-unit>
 							<trans-unit id="none">
 								<source>None</source>
+								<target state="translated">Няма</target>
 							</trans-unit>
 							<trans-unit id="single">
 								<source>Single</source>
+								<target state="translated">Еднократна</target>
 							</trans-unit>
 							<trans-unit id="looping">
 								<source>Looping</source>
+								<target state="translated">Непрекъсната</target>
 							</trans-unit>
 						</group>
 						<group id="door_mode">
 							<trans-unit id="open">
 								<source>DoorOpenMode</source>
+								<target state="translated">Отваряне врати</target>
 							</trans-unit>
 							<trans-unit id="close">
 								<source>DoorCloseMode</source>
+								<target state="translated">Затваряне врати</target>
 							</trans-unit>
 							<trans-unit id="semi_automatic">
 								<source>Semi-automatic</source>
+								<target state="translated">Полуавтоматично</target>
 							</trans-unit>
 							<trans-unit id="automatic">
 								<source>Automatic</source>
+								<target state="translated">Автоматично</target>
 							</trans-unit>
 							<trans-unit id="manual">
 								<source>Manual</source>
+								<target state="translated">Ръчно</target>
 							</trans-unit>
 						</group>
 						<trans-unit id="name">
 							<source>Device</source>
+							<target state="translated">Устройства</target>
 						</trans-unit>
 						<trans-unit id="eb">
 							<source>Eb</source>
+							<target state="translated">ЕКСТР</target>
 						</trans-unit>
 						<trans-unit id="const_speed">
 							<source>ConstSpeed</source>
+							<target state="translated">Постоянна скорост</target>
 						</trans-unit>
 						<trans-unit id="hold_brake">
 							<source>HoldBrake</source>
+							<target state="translated">Задържаща спирачка</target>
 						</trans-unit>
 						<trans-unit id="door_width">
 							<source>DoorWidth</source>
+							<target state="translated">Ширина врати</target>
 						</trans-unit>
 						<trans-unit id="door_max_tolerance">
 							<source>DoorMaxTolerance</source>
+							<target state="translated">Макс. допуск врати</target>
 						</trans-unit>
 					</group>
 					<trans-unit id="name">
 						<source>General settings</source>
+						<target state="translated">Общи</target>
 					</trans-unit>
 				</group>
 				<group id="car_settings">
@@ -4792,272 +5112,353 @@
 						<group id="axles">
 							<trans-unit id="name">
 								<source>Axles</source>
+								<target state="translated">Колооси</target>
 							</trans-unit>
 							<trans-unit id="front">
 								<source>FrontAxle</source>
+								<target state="translated">Предна колоос</target>
 							</trans-unit>
 							<trans-unit id="rear">
 								<source>RearAxle</source>
+								<target state="translated">Задна колоос</target>
 							</trans-unit>
 							<trans-unit id="mustbe_less">
 								<source>RearAxle must be less than FrontAxle.</source>
+								<target state="translated">Задната колоос трябва да бъде по-малка от предната колоос.</target>
 							</trans-unit>
 						</group>
 						<trans-unit id="name">
 							<source>General</source>
+							<target state="translated">Общи</target>
 						</trans-unit>
 						<trans-unit id="is_motor_car">
 							<source>IsMotorCar</source>
+							<target state="translated">Моторен вагон</target>
 						</trans-unit>
 						<trans-unit id="mass">
 							<source>Mass</source>
+							<target state="translated">Маса</target>
 						</trans-unit>
 						<trans-unit id="length">
 							<source>Length</source>
+							<target state="translated">Дължина</target>
 						</trans-unit>
 						<trans-unit id="width">
 							<source>Width</source>
+							<target state="translated">Ширина</target>
 						</trans-unit>
 						<trans-unit id="height">
 							<source>Height</source>
+							<target state="translated">Височина</target>
 						</trans-unit>
 						<trans-unit id="center_of_gravity_height">
 							<source>CenterOfGravityHeight</source>
+							<target state="translated">Височина център тежест</target>
 						</trans-unit>
 						<trans-unit id="exposed_frontal_area">
 							<source>ExposedFrontalArea</source>
+							<target state="translated">Открита челна площ</target>
 						</trans-unit>
 						<trans-unit id="unexposed_frontal_area">
 							<source>UnexposedFrontalArea</source>
+							<target state="translated">Закрита челна площ</target>
 						</trans-unit>
 						<trans-unit id="defined_axles">
 							<source>DefinedAxles</source>
+							<target state="translated">Зададени колооси</target>
 						</trans-unit>
 						<trans-unit id="front_bogie">
 							<source>FrontBogie</source>
+							<target state="translated">Предна талига</target>
 						</trans-unit>
 						<trans-unit id="rear_bogie">
 							<source>RearBogie</source>
+							<target state="translated">Задна талига</target>
 						</trans-unit>
 						<trans-unit id="loading_sway">
 							<source>LoadingSway</source>
+							<target state="translated">Клатене</target>
 						</trans-unit>
 						<trans-unit id="reversed">
 							<source>Reversed</source>
+							<target state="translated">Обърнат</target>
 						</trans-unit>
 						<trans-unit id="object">
 							<source>Object</source>
+							<target state="translated">Обект</target>
 						</trans-unit>
 					</group>
 					<group id="performance">
 						<trans-unit id="name">
 							<source>Performance</source>
+							<target state="translated">Динамика</target>
 						</trans-unit>
 						<trans-unit id="deceleration">
 							<source>Deceleration</source>
+							<target state="translated">Закъснение</target>
 						</trans-unit>
 						<trans-unit id="static_friction">
 							<source>CoefficientOfStaticFriction</source>
+							<target state="translated">Коефициент на сцепление</target>
 						</trans-unit>
 						<trans-unit id="rolling_resistance">
 							<source>CoefficientOfRollingResistance</source>
+							<target state="translated">Съпротивление при търкаляне</target>
 						</trans-unit>
 						<trans-unit id="aerodynamic_drag">
 							<source>AerodynamicDragCoefficient</source>
+							<target state="translated">Въздушно съпротивление</target>
 						</trans-unit>
 					</group>
 					<group id="move">
 						<trans-unit id="name">
 							<source>Move</source>
+							<target state="translated">Ход</target>
 						</trans-unit>
 						<trans-unit id="jerk_power_up">
 							<source>JerkPowerUp</source>
+							<target state="translated">Скок тяга нагоре</target>
 						</trans-unit>
 						<trans-unit id="jerk_power_down">
 							<source>JerkPowerDown</source>
+							<target state="translated">Скок тяга надолу</target>
 						</trans-unit>
 						<trans-unit id="jerk_brake_up">
 							<source>JerkBrakeUp</source>
+							<target state="translated">Скок спир. нагоре</target>
 						</trans-unit>
 						<trans-unit id="jerk_brake_down">
 							<source>JerkBrakeDown</source>
+							<target state="translated">Скок спир. надолу</target>
 						</trans-unit>
 						<trans-unit id="brake_cylinder_up">
 							<source>BrakeCylinderUp</source>
+							<target state="translated">Пълнене цилиндър</target>
 						</trans-unit>
 						<trans-unit id="brake_cylinder_down">
 							<source>BrakeCylinderDown</source>
+							<target state="translated">Изпразване цилиндър</target>
 						</trans-unit>
 					</group>
 					<group id="brake">
 						<group id="brake_type">
 							<trans-unit id="name">
 								<source>BrakeType</source>
+								<target state="translated">Тип</target>
 							</trans-unit>
 							<trans-unit id="smee">
 								<source>Electromagnetic straight air brake</source>
+								<target state="translated">Електромагнитна праводействаща въздушна спирачка</target>
 							</trans-unit>
 							<trans-unit id="ecb">
 								<source>Electro-pneumatic air brake without brake pipe</source>
+								<target state="translated">Електропневматична спирачка без главен въздухопровод</target>
 							</trans-unit>
 							<trans-unit id="cl">
 								<source>Air brake with partial release feature</source>
+								<target state="translated">Въздушна спирачка със степенно отхлабване</target>
 							</trans-unit>
 						</group>
 						<group id="loco_brake_type">
 							<trans-unit id="name">
 								<source>LocoBrakeType</source>
+								<target state="translated">Локомотивна</target>
 							</trans-unit>
 							<trans-unit id="none">
 								<source>Not fitted</source>
+								<target state="translated">Няма</target>
 							</trans-unit>
 							<trans-unit id="notched_air_brake">
 								<source>Notched air brake</source>
+								<target state="translated">Степенна въздушна спирачка</target>
 							</trans-unit>
 							<trans-unit id="cl">
 								<source>Air brake with partial release</source>
+								<target state="translated">Въздушна спирачка със степенно отхлабване</target>
 							</trans-unit>
 						</group>
 						<group id="brake_control_system">
 							<trans-unit id="name">
 								<source>BrakeControlSystem</source>
+								<target state="translated">Система</target>
 							</trans-unit>
 							<trans-unit id="none">
 								<source>None</source>
+								<target state="translated">Няма</target>
 							</trans-unit>
 							<trans-unit id="lock_out_valve">
 								<source>Closing electromagnetic valve</source>
+								<target state="translated">Затварящ електромагнитен вентил</target>
 							</trans-unit>
 							<trans-unit id="delay_including_control">
 								<source>Delay-including control</source>
+								<target state="translated">Управление със закъснение</target>
 							</trans-unit>
 						</group>
 						<trans-unit id="name">
 							<source>Brake</source>
+							<target state="translated">Спирачка</target>
 						</trans-unit>
 						<trans-unit id="brake_control_speed">
 							<source>BrakeControlSpeed</source>
+							<target state="translated">Скорост</target>
 						</trans-unit>
 					</group>
 					<group id="pressure">
 						<trans-unit id="name">
 							<source>Pressure</source>
+							<target state="translated">Налягане</target>
 						</trans-unit>
 						<trans-unit id="brake_cylinder_service_max">
 							<source>BrakeCylinderServiceMaximumPressure</source>
+							<target state="translated">Макс. служебно наляг. цилиндър</target>
 						</trans-unit>
 						<trans-unit id="brake_cylinder_emergency_max">
 							<source>BrakeCylinderEmergencyMaximumPressure</source>
+							<target state="translated">Макс. екстрено наляг. цилиндър</target>
 						</trans-unit>
 						<trans-unit id="main_reservoir_min">
 							<source>MainReservoirMinimumPressure</source>
+							<target state="translated">Мин. налягане гл. резервоар</target>
 						</trans-unit>
 						<trans-unit id="main_reservoir_max">
 							<source>MainReservoirMaximumPressure</source>
+							<target state="translated">Макс. налягане гл. резервоар</target>
 						</trans-unit>
 						<trans-unit id="brake_pipe_normal">
 							<source>BrakePipeNormalPressure</source>
+							<target state="translated">Норм. наляг. гл. въздухопровод</target>
 						</trans-unit>
 					</group>
 					<group id="delay">
 						<group id="edit_entry">
 							<trans-unit id="name">
 								<source>Edit entry</source>
+								<target state="translated">Редактиране</target>
 							</trans-unit>
 							<trans-unit id="up">
 								<source>Up</source>
+								<target state="translated">Нагоре</target>
 							</trans-unit>
 							<trans-unit id="down">
 								<source>Down</source>
+								<target state="translated">Надолу</target>
 							</trans-unit>
 						</group>
 						<trans-unit id="name">
 							<source>Delay</source>
+							<target state="translated">Времезакъснение</target>
 						</trans-unit>
 						<trans-unit id="power">
 							<source>Power</source>
+							<target state="translated">Тяга</target>
 						</trans-unit>
 						<trans-unit id="brake">
 							<source>Brake</source>
+							<target state="translated">Спирачка</target>
 						</trans-unit>
 						<trans-unit id="loco_brake">
 							<source>LocoBrake</source>
+							<target state="translated">Локомотивна</target>
 						</trans-unit>
 						<trans-unit id="electric_brake">
 							<source>ElectricBrake</source>
+							<target state="translated">Електрическа</target>
 						</trans-unit>
 						<trans-unit id="notch">
 							<source>Notch</source>
+							<target state="translated">Степен</target>
 						</trans-unit>
 						<trans-unit id="value">
 							<source>Value</source>
+							<target state="translated">Стойност</target>
 						</trans-unit>
 					</group>
 					<trans-unit id="name">
 						<source>Car settings</source>
+						<target state="translated">Вагон</target>
 					</trans-unit>
 				</group>
 				<group id="acceleration_settings">
 					<group id="parameter">
 						<trans-unit id="name">
 							<source>Parameter</source>
+							<target state="translated">Параметри</target>
 						</trans-unit>
 						<trans-unit id="a0">
 							<source>a0</source>
+							<target state="translated">a0</target>
 						</trans-unit>
 						<trans-unit id="a1">
 							<source>a1</source>
+							<target state="translated">a1</target>
 						</trans-unit>
 						<trans-unit id="v1">
 							<source>v1</source>
+							<target state="translated">v1</target>
 						</trans-unit>
 						<trans-unit id="v2">
 							<source>v2</source>
+							<target state="translated">v2</target>
 						</trans-unit>
 						<trans-unit id="e">
 							<source>e (2.0)</source>
+							<target state="translated">e (2.0)</target>
 						</trans-unit>
 					</group>
 					<group id="preview">
 						<trans-unit id="name">
 							<source>Preview</source>
+							<target state="translated">Преглед</target>
 						</trans-unit>
 						<trans-unit id="subtract_deceleration">
 							<source>Subtract deceleration due to air and rolling resistance</source>
+							<target state="translated">Извади съпр. на въздуха и търкалянето</target>
 						</trans-unit>
 						<trans-unit id="x">
 							<source>X</source>
+							<target state="translated">X</target>
 						</trans-unit>
 						<trans-unit id="y">
 							<source>Y</source>
+							<target state="translated">Y</target>
 						</trans-unit>
 						<trans-unit id="x_min">
 							<source>x-min</source>
+							<target state="translated">x-мин</target>
 						</trans-unit>
 						<trans-unit id="x_max">
 							<source>x-max</source>
+							<target state="translated">x-макс</target>
 						</trans-unit>
 						<trans-unit id="y_min">
 							<source>y-min</source>
+							<target state="translated">y-мин</target>
 						</trans-unit>
 						<trans-unit id="y_max">
 							<source>y-max</source>
+							<target state="translated">y-макс</target>
 						</trans-unit>
 						<trans-unit id="zoom_in">
 							<source>Zoom In</source>
+							<target state="translated">Приближаване</target>
 						</trans-unit>
 						<trans-unit id="zoom_out">
 							<source>Zoom Out</source>
+							<target state="translated">Отдалечаване</target>
 						</trans-unit>
 						<trans-unit id="reset">
 							<source>Reset</source>
+							<target state="translated">Нулиране</target>
 						</trans-unit>
 					</group>
 					<trans-unit id="name">
 						<source>Acceleration settings</source>
+						<target state="translated">Ускорение</target>
 					</trans-unit>
 					<trans-unit id="notch">
 						<source>Notch</source>
+						<target state="translated">Степен</target>
 					</trans-unit>
 				</group>
 				<group id="motor_sound_settings">
@@ -5065,700 +5466,901 @@
 						<group id="edit">
 							<trans-unit id="name">
 								<source>Edit</source>
+								<target state="translated">Редактиране</target>
 							</trans-unit>
 							<trans-unit id="undo">
 								<source>Undo</source>
+								<target state="translated">Отменяне</target>
 							</trans-unit>
 							<trans-unit id="redo">
 								<source>Redo</source>
+								<target state="translated">Възстановяване</target>
 							</trans-unit>
 							<trans-unit id="cut">
 								<source>Cut</source>
+								<target state="translated">Изрязване</target>
 							</trans-unit>
 							<trans-unit id="copy">
 								<source>Copy</source>
+								<target state="translated">Копиране</target>
 							</trans-unit>
 							<trans-unit id="paste">
 								<source>Paste</source>
+								<target state="translated">Поставяне</target>
 							</trans-unit>
 							<trans-unit id="cleanup">
 								<source>Cleanup</source>
+								<target state="translated">Изчистване</target>
 							</trans-unit>
 							<trans-unit id="delete">
 								<source>Delete</source>
+								<target state="translated">Изтриване</target>
 							</trans-unit>
 						</group>
 						<group id="view">
 							<trans-unit id="name">
 								<source>View</source>
+								<target state="translated">Преглеждане</target>
 							</trans-unit>
 							<trans-unit id="power">
 								<source>Power</source>
+								<target state="translated">Тяга</target>
 							</trans-unit>
 							<trans-unit id="brake">
 								<source>Brake</source>
+								<target state="translated">Спирачка</target>
 							</trans-unit>
 							<trans-unit id="track">
 								<source>Track</source>
+								<target state="translated">Пътека</target>
 							</trans-unit>
 						</group>
 						<group id="input">
 							<trans-unit id="name">
 								<source>Input</source>
+								<target state="translated">Въвеждане</target>
 							</trans-unit>
 							<trans-unit id="pitch">
 								<source>Pitch</source>
+								<target state="translated">Височина</target>
 							</trans-unit>
 							<trans-unit id="volume">
 								<source>Volume</source>
+								<target state="translated">Сила</target>
 							</trans-unit>
 							<trans-unit id="sound_index">
 								<source>Sound source index</source>
+								<target state="translated">Индекс на звуковия източник</target>
 							</trans-unit>
 							<trans-unit id="sound_index_none">
 								<source>None</source>
+								<target state="translated">Няма</target>
 							</trans-unit>
 						</group>
 						<group id="tool">
 							<trans-unit id="name">
 								<source>Tool</source>
+								<target state="translated">Инструмент</target>
 							</trans-unit>
 							<trans-unit id="select">
 								<source>Select</source>
+								<target state="translated">Избиране</target>
 							</trans-unit>
 							<trans-unit id="move">
 								<source>Move</source>
+								<target state="translated">Преместване</target>
 							</trans-unit>
 							<trans-unit id="dot">
 								<source>Dot</source>
+								<target state="translated">Точка</target>
 							</trans-unit>
 							<trans-unit id="line">
 								<source>Line</source>
+								<target state="translated">Линия</target>
 							</trans-unit>
 						</group>
 					</group>
 					<group id="view_setting">
 						<trans-unit id="name">
 							<source>View setting</source>
+							<target state="translated">Изглед</target>
 						</trans-unit>
 						<trans-unit id="min_velocity">
 							<source>x-min(Velocity)</source>
+							<target state="translated">x-мин (скорост)</target>
 						</trans-unit>
 						<trans-unit id="max_velocity">
 							<source>x-max(Velocity)</source>
+							<target state="translated">x-макс (скорост)</target>
 						</trans-unit>
 						<trans-unit id="min_pitch">
 							<source>y-min(Pitch)</source>
+							<target state="translated">y-мин (височина)</target>
 						</trans-unit>
 						<trans-unit id="max_pitch">
 							<source>y-max(Pitch)</source>
+							<target state="translated">y-макс (височина)</target>
 						</trans-unit>
 						<trans-unit id="min_volume">
 							<source>y-min(Volume)</source>
+							<target state="translated">y-мин (сила)</target>
 						</trans-unit>
 						<trans-unit id="max_volume">
 							<source>y-max(Volume)</source>
+							<target state="translated">y-макс (сила)</target>
 						</trans-unit>
 						<trans-unit id="zoom_in">
 							<source>Zoom In</source>
+							<target state="translated">Приближаване</target>
 						</trans-unit>
 						<trans-unit id="zoom_out">
 							<source>Zoom Out</source>
+							<target state="translated">Отдалечаване</target>
 						</trans-unit>
 						<trans-unit id="reset">
 							<source>Reset</source>
+							<target state="translated">Нулиране</target>
 						</trans-unit>
 					</group>
 					<group id="direct_input">
 						<trans-unit id="name">
 							<source>Direct input</source>
+							<target state="translated">Директно въвеждане</target>
 						</trans-unit>
 						<trans-unit id="x">
 							<source>x coordinate</source>
+							<target state="translated">Координата x</target>
 						</trans-unit>
 						<trans-unit id="y">
 							<source>y coordinate</source>
+							<target state="translated">Координата y</target>
 						</trans-unit>
 						<trans-unit id="dot">
 							<source>Dot</source>
+							<target state="translated">Точка</target>
 						</trans-unit>
 						<trans-unit id="move">
 							<source>Move</source>
+							<target state="translated">Преместване</target>
 						</trans-unit>
 					</group>
 					<group id="play_setting">
 						<group id="source">
 							<trans-unit id="name">
 								<source>Sound source setting</source>
+								<target state="translated">Индекс на звуковия източник</target>
 							</trans-unit>
 							<trans-unit id="run">
 								<source>Running sound</source>
+								<target state="translated">Звук при движение</target>
 							</trans-unit>
 							<trans-unit id="track">
 								<source>Track</source>
+								<target state="translated">Пътека</target>
 							</trans-unit>
 						</group>
 						<group id="area">
 							<trans-unit id="name">
 								<source>Area setting</source>
+								<target state="translated">Област</target>
 							</trans-unit>
 							<trans-unit id="loop">
 								<source>Loop playback</source>
+								<target state="translated">Повтаряне</target>
 							</trans-unit>
 							<trans-unit id="constant">
 								<source>Constant speed</source>
+								<target state="translated">Постоянна скорост</target>
 							</trans-unit>
 							<trans-unit id="acceleration">
 								<source>Acceleration</source>
+								<target state="translated">Ускорение</target>
 							</trans-unit>
 							<trans-unit id="swap">
 								<source>Swap</source>
+								<target state="translated">Разменяне</target>
 							</trans-unit>
 						</group>
 						<trans-unit id="name">
 							<source>Playback setting</source>
+							<target state="translated">Възпроизвеждане</target>
 						</trans-unit>
 						<trans-unit id="play">
 							<source>Playback</source>
+							<target state="translated">Възпроизвеждане</target>
 						</trans-unit>
 						<trans-unit id="pause">
 							<source>Pause</source>
+							<target state="translated">Паузиране</target>
 						</trans-unit>
 						<trans-unit id="stop">
 							<source>Stop</source>
+							<target state="translated">Спиране</target>
 						</trans-unit>
 					</group>
 					<group id="vertex_info">
 						<trans-unit id="name">
 							<source>Vertex information</source>
+							<target state="translated">Информация за върха</target>
 						</trans-unit>
 						<trans-unit id="velocity">
 							<source>Velocity</source>
+							<target state="translated">Скорост</target>
 						</trans-unit>
 						<trans-unit id="pitch">
 							<source>Pitch</source>
+							<target state="translated">Височина</target>
 						</trans-unit>
 						<trans-unit id="volume">
 							<source>Volume</source>
+							<target state="translated">Сила</target>
 						</trans-unit>
 						<trans-unit id="sound_index">
 							<source>Sound source index</source>
+							<target state="translated">Индекс на звуковия източник</target>
 						</trans-unit>
 					</group>
 					<group id="status">
 						<group id="type">
 							<trans-unit id="name">
 								<source>Type</source>
+								<target state="translated">Тип</target>
 							</trans-unit>
 							<trans-unit id="power">
 								<source>Power</source>
+								<target state="translated">Тяга</target>
 							</trans-unit>
 							<trans-unit id="brake">
 								<source>Brake</source>
+								<target state="translated">Спирачка</target>
 							</trans-unit>
 						</group>
 						<group id="track">
 							<trans-unit id="name">
 								<source>Track</source>
+								<target state="translated">Пътека</target>
 							</trans-unit>
 						</group>
 						<group id="mode">
 							<trans-unit id="name">
 								<source>Mode</source>
+								<target state="translated">Режим</target>
 							</trans-unit>
 							<trans-unit id="pitch">
 								<source>Pitch</source>
+								<target state="translated">Височина</target>
 							</trans-unit>
 							<trans-unit id="volume">
 								<source>Volume</source>
+								<target state="translated">Сила</target>
 							</trans-unit>
 							<trans-unit id="sound_index">
 								<source>Sound source index</source>
+								<target state="translated">Индекс на звуковия източник</target>
 							</trans-unit>
 						</group>
 						<group id="tool">
 							<trans-unit id="name">
 								<source>Tool</source>
+								<target state="translated">Инструмент</target>
 							</trans-unit>
 							<trans-unit id="select">
 								<source>Select</source>
+								<target state="translated">Избиране</target>
 							</trans-unit>
 							<trans-unit id="move">
 								<source>Move</source>
+								<target state="translated">Преместване</target>
 							</trans-unit>
 							<trans-unit id="dot">
 								<source>Dot</source>
+								<target state="translated">Точка</target>
 							</trans-unit>
 							<trans-unit id="line">
 								<source>Line</source>
+								<target state="translated">Линия</target>
 							</trans-unit>
 						</group>
 						<group id="xy">
 							<trans-unit id="velocity">
 								<source>Velocity</source>
+								<target state="translated">Скорост</target>
 							</trans-unit>
 							<trans-unit id="pitch">
 								<source>Pitch</source>
+								<target state="translated">Височина</target>
 							</trans-unit>
 							<trans-unit id="volume">
 								<source>Volume</source>
+								<target state="translated">Сила</target>
 							</trans-unit>
 						</group>
 					</group>
 					<group id="message">
 						<trans-unit id="vertex_exist">
 							<source>A point already exists at the same x coordinate, do you want to overwrite it?</source>
+							<target state="translated">Вече съществува точка на същата координата x. Искате ли да я презапишете?</target>
 						</trans-unit>
 					</group>
 					<trans-unit id="name">
 						<source>Motor sound settings</source>
+						<target state="translated">Звук на мотора</target>
 					</trans-unit>
 				</group>
 				<group id="coupler_settings">
 					<group id="general">
 						<trans-unit id="name">
 							<source>General</source>
+							<target state="translated">Общи</target>
 						</trans-unit>
 						<trans-unit id="min">
 							<source>Min</source>
+							<target state="translated">Мин</target>
 						</trans-unit>
 						<trans-unit id="max">
 							<source>Max</source>
+							<target state="translated">Макс</target>
 						</trans-unit>
 					</group>
 					<trans-unit id="name">
 						<source>Coupler settings</source>
+						<target state="translated">Сцепове</target>
 					</trans-unit>
 				</group>
 				<group id="panel_settings">
 					<group id="subject">
 						<trans-unit id="name">
 							<source>Subject</source>
+							<target state="translated">Обект</target>
 						</trans-unit>
 						<trans-unit id="base">
 							<source>Base</source>
+							<target state="translated">Основа</target>
 						</trans-unit>
 						<trans-unit id="baseoption">
 							<source>Base option</source>
+							<target state="translated">Опция</target>
 						</trans-unit>
 						<trans-unit id="suffix">
 							<source>Suffix</source>
+							<target state="translated">Наставка</target>
 						</trans-unit>
 						<trans-unit id="suffixoption">
 							<source>Suffix option</source>
+							<target state="translated">Опция</target>
 						</trans-unit>
 					</group>
 					<group id="this">
 						<group id="center">
 							<trans-unit id="name">
 								<source>Center origin</source>
+								<target state="translated">Начало в центъра</target>
 							</trans-unit>
 							<trans-unit id="x">
 								<source>X</source>
+								<target state="translated">X</target>
 							</trans-unit>
 							<trans-unit id="y">
 								<source>Y</source>
+								<target state="translated">Y</target>
 							</trans-unit>
 						</group>
 						<group id="origin">
 							<trans-unit id="name">
 								<source>Track origin</source>
+								<target state="translated">Изходна точка</target>
 							</trans-unit>
 							<trans-unit id="x">
 								<source>X</source>
+								<target state="translated">X</target>
 							</trans-unit>
 							<trans-unit id="y">
 								<source>Y</source>
+								<target state="translated">Y</target>
 							</trans-unit>
 						</group>
 						<trans-unit id="name">
 							<source>This</source>
+							<target state="translated">Този</target>
 						</trans-unit>
 						<trans-unit id="resolution">
 							<source>Resolution</source>
+							<target state="translated">Резолюция</target>
 						</trans-unit>
 						<trans-unit id="left">
 							<source>Left</source>
+							<target state="translated">Отляво</target>
 						</trans-unit>
 						<trans-unit id="right">
 							<source>Right</source>
+							<target state="translated">Отдясно</target>
 						</trans-unit>
 						<trans-unit id="top">
 							<source>Top</source>
+							<target state="translated">Отгоре</target>
 						</trans-unit>
 						<trans-unit id="bottom">
 							<source>Bottom</source>
+							<target state="translated">Отдолу</target>
 						</trans-unit>
 						<trans-unit id="daytime_image">
 							<source>DaytimeImage</source>
+							<target state="translated">Дневно изображение</target>
 						</trans-unit>
 						<trans-unit id="nighttime_image">
 							<source>NighttimeImage</source>
+							<target state="translated">Нощно изображение</target>
 						</trans-unit>
 						<trans-unit id="transparent_color">
 							<source>TransparentColor</source>
+							<target state="translated">Прозрачен цвят</target>
 						</trans-unit>
 					</group>
 					<group id="screen">
 						<trans-unit id="name">
 							<source>Screen</source>
+							<target state="translated">Екран</target>
 						</trans-unit>
 						<trans-unit id="number">
 							<source>Number</source>
+							<target state="translated">Номер</target>
 						</trans-unit>
 						<trans-unit id="layer">
 							<source>Layer</source>
+							<target state="translated">Слой</target>
 						</trans-unit>
 					</group>
 					<group id="pilot_lamp">
 						<group id="location">
 							<trans-unit id="name">
 								<source>Location</source>
+								<target state="translated">Позиция</target>
 							</trans-unit>
 							<trans-unit id="x">
 								<source>X</source>
+								<target state="translated">X</target>
 							</trans-unit>
 							<trans-unit id="y">
 								<source>Y</source>
+								<target state="translated">Y</target>
 							</trans-unit>
 						</group>
 						<trans-unit id="name">
 							<source>PilotLamp</source>
+							<target state="translated">Сигнална лампа</target>
 						</trans-unit>
 						<trans-unit id="subject">
 							<source>Subject</source>
+							<target state="translated">Обект</target>
 						</trans-unit>
 						<trans-unit id="daytime_image">
 							<source>DaytimeImage</source>
+							<target state="translated">Дневно изображение</target>
 						</trans-unit>
 						<trans-unit id="nighttime_image">
 							<source>NighttimeImage</source>
+							<target state="translated">Нощно изображение</target>
 						</trans-unit>
 						<trans-unit id="transparent_color">
 							<source>TransparentColor</source>
+							<target state="translated">Прозрачен цвят</target>
 						</trans-unit>
 						<trans-unit id="layer">
 							<source>Layer</source>
+							<target state="translated">Слой</target>
 						</trans-unit>
 					</group>
 					<group id="needle">
 						<group id="location">
 							<trans-unit id="name">
 								<source>Location</source>
+								<target state="translated">Позиция</target>
 							</trans-unit>
 							<trans-unit id="x">
 								<source>X</source>
+								<target state="translated">X</target>
 							</trans-unit>
 							<trans-unit id="y">
 								<source>Y</source>
+								<target state="translated">Y</target>
 							</trans-unit>
 						</group>
 						<group id="origin">
 							<trans-unit id="name">
 								<source>Origin</source>
+								<target state="translated">Център</target>
 							</trans-unit>
 							<trans-unit id="x">
 								<source>X</source>
+								<target state="translated">X</target>
 							</trans-unit>
 							<trans-unit id="y">
 								<source>Y</source>
+								<target state="translated">Y</target>
 							</trans-unit>
 						</group>
 						<trans-unit id="name">
 							<source>Needle</source>
+							<target state="translated">Стрелка</target>
 						</trans-unit>
 						<trans-unit id="subject">
 							<source>Subject</source>
+							<target state="translated">Обект</target>
 						</trans-unit>
 						<trans-unit id="defined_radius">
 							<source>DefinedRadius</source>
+							<target state="translated">Зададен</target>
 						</trans-unit>
 						<trans-unit id="radius">
 							<source>Radius</source>
+							<target state="translated">Радиус</target>
 						</trans-unit>
 						<trans-unit id="daytime_image">
 							<source>DaytimeImage</source>
+							<target state="translated">Дневно изображение</target>
 						</trans-unit>
 						<trans-unit id="nighttime_image">
 							<source>NighttimeImage</source>
+							<target state="translated">Нощно изображение</target>
 						</trans-unit>
 						<trans-unit id="color">
 							<source>Color</source>
+							<target state="translated">Цвят</target>
 						</trans-unit>
 						<trans-unit id="transparent_color">
 							<source>TransparentColor</source>
+							<target state="translated">Прозрачен цвят</target>
 						</trans-unit>
 						<trans-unit id="defined_origin">
 							<source>DefinedOrigin</source>
+							<target state="translated">Зададен център</target>
 						</trans-unit>
 						<trans-unit id="initial_angle">
 							<source>InitialAngle</source>
+							<target state="translated">Начален ъгъл</target>
 						</trans-unit>
 						<trans-unit id="last_angle">
 							<source>LastAngle</source>
+							<target state="translated">Краен ъгъл</target>
 						</trans-unit>
 						<trans-unit id="minimum">
 							<source>Minimum</source>
+							<target state="translated">Минимум</target>
 						</trans-unit>
 						<trans-unit id="maximum">
 							<source>Maximum</source>
+							<target state="translated">Максимум</target>
 						</trans-unit>
 						<trans-unit id="defined_natural_freq">
 							<source>DefinedNaturalFreq</source>
+							<target state="translated">Зададена</target>
 						</trans-unit>
 						<trans-unit id="natural_freq">
 							<source>NaturalFreq</source>
+							<target state="translated">Собствена честота</target>
 						</trans-unit>
 						<trans-unit id="defined_damping_ratio">
 							<source>DefiedDampingRatio</source>
+							<target state="translated">Зададен</target>
 						</trans-unit>
 						<trans-unit id="damping_ratio">
 							<source>DampingRatio</source>
+							<target state="translated">Коеф. на затихване</target>
 						</trans-unit>
 						<trans-unit id="backstop">
 							<source>Backstop</source>
+							<target state="translated">Ограничител</target>
 						</trans-unit>
 						<trans-unit id="smoothed">
 							<source>smoothed</source>
+							<target state="translated">загладена</target>
 						</trans-unit>
 						<trans-unit id="layer">
 							<source>Layer</source>
+							<target state="translated">Слой</target>
 						</trans-unit>
 					</group>
 					<group id="digital_number">
 						<group id="location">
 							<trans-unit id="name">
 								<source>Location</source>
+								<target state="translated">Позиция</target>
 							</trans-unit>
 							<trans-unit id="x">
 								<source>X</source>
+								<target state="translated">X</target>
 							</trans-unit>
 							<trans-unit id="y">
 								<source>Y</source>
+								<target state="translated">Y</target>
 							</trans-unit>
 						</group>
 						<trans-unit id="name">
 							<source>DigitalNumber</source>
+							<target state="translated">Цифров брояч</target>
 						</trans-unit>
 						<trans-unit id="subject">
 							<source>Subject</source>
+							<target state="translated">Обект</target>
 						</trans-unit>
 						<trans-unit id="daytime_image">
 							<source>DaytimeImage</source>
+							<target state="translated">Дневно изображение</target>
 						</trans-unit>
 						<trans-unit id="nighttime_image">
 							<source>NighttimeImage</source>
+							<target state="translated">Нощно изображение</target>
 						</trans-unit>
 						<trans-unit id="transparent_color">
 							<source>TransparentColor</source>
+							<target state="translated">Прозрачен цвят</target>
 						</trans-unit>
 						<trans-unit id="layer">
 							<source>Layer</source>
+							<target state="translated">Слой</target>
 						</trans-unit>
 						<trans-unit id="interval">
 							<source>Interval</source>
+							<target state="translated">Интервал</target>
 						</trans-unit>
 					</group>
 					<group id="digital_gauge">
 						<group id="location">
 							<trans-unit id="name">
 								<source>Location</source>
+								<target state="translated">Позиция</target>
 							</trans-unit>
 							<trans-unit id="x">
 								<source>X</source>
+								<target state="translated">X</target>
 							</trans-unit>
 							<trans-unit id="y">
 								<source>Y</source>
+								<target state="translated">Y</target>
 							</trans-unit>
 						</group>
 						<trans-unit id="name">
 							<source>DigitalGauge</source>
+							<target state="translated">Цифров уред</target>
 						</trans-unit>
 						<trans-unit id="subject">
 							<source>Subject</source>
+							<target state="translated">Обект</target>
 						</trans-unit>
 						<trans-unit id="radius">
 							<source>Radius</source>
+							<target state="translated">Радиус</target>
 						</trans-unit>
 						<trans-unit id="color">
 							<source>Color</source>
+							<target state="translated">Цвят</target>
 						</trans-unit>
 						<trans-unit id="initial_angle">
 							<source>InitialAngle</source>
+							<target state="translated">Начален ъгъл</target>
 						</trans-unit>
 						<trans-unit id="last_angle">
 							<source>LastAngle</source>
+							<target state="translated">Краен ъгъл</target>
 						</trans-unit>
 						<trans-unit id="minimum">
 							<source>Minimum</source>
+							<target state="translated">Минимум</target>
 						</trans-unit>
 						<trans-unit id="maximum">
 							<source>Maximum</source>
+							<target state="translated">Максимум</target>
 						</trans-unit>
 						<trans-unit id="step">
 							<source>Step</source>
+							<target state="translated">Стъпка</target>
 						</trans-unit>
 						<trans-unit id="layer">
 							<source>Layer</source>
+							<target state="translated">Слой</target>
 						</trans-unit>
 					</group>
 					<group id="linear_gauge">
 						<group id="location">
 							<trans-unit id="name">
 								<source>Location</source>
+								<target state="translated">Позиция</target>
 							</trans-unit>
 							<trans-unit id="x">
 								<source>X</source>
+								<target state="translated">X</target>
 							</trans-unit>
 							<trans-unit id="y">
 								<source>Y</source>
+								<target state="translated">Y</target>
 							</trans-unit>
 						</group>
 						<group id="direction">
 							<trans-unit id="name">
 								<source>Direction</source>
+								<target state="translated">Посока</target>
 							</trans-unit>
 							<trans-unit id="x">
 								<source>X</source>
+								<target state="translated">X</target>
 							</trans-unit>
 							<trans-unit id="y">
 								<source>Y</source>
+								<target state="translated">Y</target>
 							</trans-unit>
 						</group>
 						<trans-unit id="name">
 							<source>LinearGauge</source>
+							<target state="translated">Линеен уред</target>
 						</trans-unit>
 						<trans-unit id="subject">
 							<source>Subject</source>
+							<target state="translated">Обект</target>
 						</trans-unit>
 						<trans-unit id="daytime_image">
 							<source>DaytimeImage</source>
+							<target state="translated">Дневно изображение</target>
 						</trans-unit>
 						<trans-unit id="nighttime_image">
 							<source>NighttimeImage</source>
+							<target state="translated">Нощно изображение</target>
 						</trans-unit>
 						<trans-unit id="transparent_color">
 							<source>TransparentColor</source>
+							<target state="translated">Прозрачен цвят</target>
 						</trans-unit>
 						<trans-unit id="minimum">
 							<source>Minimum</source>
+							<target state="translated">Минимум</target>
 						</trans-unit>
 						<trans-unit id="maximum">
 							<source>Maximum</source>
+							<target state="translated">Максимум</target>
 						</trans-unit>
 						<trans-unit id="width">
 							<source>Width</source>
+							<target state="translated">Ширина</target>
 						</trans-unit>
 						<trans-unit id="layer">
 							<source>Layer</source>
+							<target state="translated">Слой</target>
 						</trans-unit>
 					</group>
 					<group id="timetable">
 						<group id="location">
 							<trans-unit id="name">
 								<source>Location</source>
+								<target state="translated">Позиция</target>
 							</trans-unit>
 							<trans-unit id="x">
 								<source>X</source>
+								<target state="translated">X</target>
 							</trans-unit>
 							<trans-unit id="y">
 								<source>Y</source>
+								<target state="translated">Y</target>
 							</trans-unit>
 						</group>
 						<trans-unit id="name">
 							<source>Timetable</source>
+							<target state="translated">Разписание</target>
 						</trans-unit>
 						<trans-unit id="height">
 							<source>Height</source>
+							<target state="translated">Височина</target>
 						</trans-unit>
 						<trans-unit id="width">
 							<source>Width</source>
+							<target state="translated">Ширина</target>
 						</trans-unit>
 						<trans-unit id="transparent_color">
 							<source>TransparentColor</source>
+							<target state="translated">Прозрачен цвят</target>
 						</trans-unit>
 						<trans-unit id="layer">
 							<source>Layer</source>
+							<target state="translated">Слой</target>
 						</trans-unit>
 					</group>
 					<group id="touch">
 						<group id="location">
 							<trans-unit id="name">
 								<source>Location</source>
+								<target state="translated">Позиция</target>
 							</trans-unit>
 							<trans-unit id="x">
 								<source>X</source>
+								<target state="translated">X</target>
 							</trans-unit>
 							<trans-unit id="y">
 								<source>Y</source>
+								<target state="translated">Y</target>
 							</trans-unit>
 						</group>
 						<group id="size">
 							<trans-unit id="name">
 								<source>Size</source>
+								<target state="translated">Размер</target>
 							</trans-unit>
 							<trans-unit id="x">
 								<source>X</source>
+								<target state="translated">X</target>
 							</trans-unit>
 							<trans-unit id="y">
 								<source>Y</source>
+								<target state="translated">Y</target>
 							</trans-unit>
 						</group>
 						<trans-unit id="name">
 							<source>Touch</source>
+							<target state="translated">Сензорна зона</target>
 						</trans-unit>
 						<trans-unit id="jump_screen">
 							<source>JumpScreen</source>
+							<target state="translated">Превключване</target>
 						</trans-unit>
 						<trans-unit id="sound_command">
 							<source>Sound and command</source>
+							<target state="translated">Звук и команда</target>
 						</trans-unit>
 						<trans-unit id="layer">
 							<source>Layer</source>
+							<target state="translated">Слой</target>
 						</trans-unit>
 					</group>
 					<group id="sound_command">
 						<group id="tree">
 							<trans-unit id="touch_element">
 								<source>Touch element</source>
+								<target state="translated">Сензорен елемент</target>
 							</trans-unit>
 							<trans-unit id="sounds">
 								<source>Sounds</source>
+								<target state="translated">Звуци</target>
 							</trans-unit>
 							<trans-unit id="commands">
 								<source>Commands</source>
+								<target state="translated">Команди</target>
 							</trans-unit>
 						</group>
 						<group id="edit_entry">
 							<group id="sound">
 								<trans-unit id="index">
 									<source>Index</source>
+									<target state="translated">Индекс</target>
 								</trans-unit>
 							</group>
 							<group id="command">
 								<trans-unit id="name">
 									<source>Key</source>
+									<target state="translated">Ключ</target>
 								</trans-unit>
 								<trans-unit id="option">
 									<source>Option</source>
+									<target state="translated">Опция</target>
 								</trans-unit>
 							</group>
 							<trans-unit id="name">
 								<source>Edit entry</source>
+								<target state="translated">Редактиране</target>
 							</trans-unit>
 							<trans-unit id="sound">
 								<source>Sound</source>
+								<target state="translated">Звук</target>
 							</trans-unit>
 							<trans-unit id="command">
 								<source>Command</source>
+								<target state="translated">Команда</target>
 							</trans-unit>
 						</group>
 						<trans-unit id="name">
 							<source>Sound and command</source>
+							<target state="translated">Звук и команда</target>
 						</trans-unit>
 					</group>
 					<trans-unit id="name">
 						<source>Panel settings</source>
+						<target state="translated">Панел</target>
 					</trans-unit>
 				</group>
 				<group id="sound_settings">
@@ -5766,184 +6368,237 @@
 						<group id="section">
 							<trans-unit id="name">
 								<source>Section select</source>
+								<target state="translated">Секция</target>
 							</trans-unit>
 						</group>
 						<group id="key">
 							<trans-unit id="name">
 								<source>Key type select</source>
+								<target state="translated">Тип ключа</target>
 							</trans-unit>
 						</group>
 						<group id="value">
 							<group id="position">
 								<trans-unit id="name">
 									<source>Position</source>
+									<target state="translated">Позиция</target>
 								</trans-unit>
 								<trans-unit id="x">
 									<source>X</source>
+									<target state="translated">X</target>
 								</trans-unit>
 								<trans-unit id="y">
 									<source>Y</source>
+									<target state="translated">Y</target>
 								</trans-unit>
 								<trans-unit id="z">
 									<source>Z</source>
+									<target state="translated">Z</target>
 								</trans-unit>
 							</group>
 							<trans-unit id="name">
 								<source>Input value</source>
+								<target state="translated">Стойност</target>
 							</trans-unit>
 							<trans-unit id="filename">
 								<source>Filename</source>
+								<target state="translated">Име</target>
 							</trans-unit>
 							<trans-unit id="radius">
 								<source>Radius</source>
+								<target state="translated">Радиус</target>
 							</trans-unit>
 							<trans-unit id="position">
 								<source>Position setting</source>
+								<target state="translated">Позиция</target>
 							</trans-unit>
 						</group>
 						<trans-unit id="name">
 							<source>Edit entry</source>
+							<target state="translated">Редактиране</target>
 						</trans-unit>
 					</group>
 					<trans-unit id="name">
 						<source>Sound settings</source>
+						<target state="translated">Звук</target>
 					</trans-unit>
 					<trans-unit id="key">
 						<source>Key</source>
+						<target state="translated">Ключ</target>
 					</trans-unit>
 					<trans-unit id="filename">
 						<source>Filename</source>
+						<target state="translated">Име</target>
 					</trans-unit>
 					<trans-unit id="position">
 						<source>Position</source>
+						<target state="translated">Позиция</target>
 					</trans-unit>
 					<trans-unit id="radius">
 						<source>Radius</source>
+						<target state="translated">Радиус</target>
 					</trans-unit>
 				</group>
 				<group id="import_export">
 					<group id="train">
 						<trans-unit id="name">
 							<source>Train setting file</source>
+							<target state="translated">Файл с настройки на влака</target>
 						</trans-unit>
 						<trans-unit id="old_format">
 							<source>Old format</source>
+							<target state="translated">Стар формат</target>
 						</trans-unit>
 						<trans-unit id="traindat">
 							<source>Train.dat</source>
+							<target state="translated">Train.dat</target>
 						</trans-unit>
 						<trans-unit id="extensionscfg">
 							<source>Extensions.cfg</source>
+							<target state="translated">Extensions.cfg</target>
 						</trans-unit>
 					</group>
 					<group id="panel">
 						<trans-unit id="name">
 							<source>Panel Setting File</source>
+							<target state="translated">Файл с настройки на панела</target>
 						</trans-unit>
 						<trans-unit id="panel2cfg">
 							<source>Panel2.cfg</source>
+							<target state="translated">Panel2.cfg</target>
 						</trans-unit>
 						<trans-unit id="panelxml">
 							<source>Panel.xml</source>
+							<target state="translated">Panel.xml</target>
 						</trans-unit>
 					</group>
 					<group id="sound">
 						<trans-unit id="name">
 							<source>Sound setting file</source>
+							<target state="translated">Файл с настройки на звука</target>
 						</trans-unit>
 						<trans-unit id="no_setting_file">
 							<source>No setting file</source>
+							<target state="translated">Без файл с настройки</target>
 						</trans-unit>
 						<trans-unit id="soundcfg">
 							<source>Sound.cfg</source>
+							<target state="translated">Sound.cfg</target>
 						</trans-unit>
 						<trans-unit id="soundxml">
 							<source>Sound.xml</source>
+							<target state="translated">Sound.xml</target>
 						</trans-unit>
 					</group>
 					<trans-unit id="import_name">
 						<source>Import</source>
+						<target state="translated">Импорт</target>
 					</trans-unit>
 					<trans-unit id="export_name">
 						<source>Export</source>
+						<target state="translated">Експорт</target>
 					</trans-unit>
 					<trans-unit id="folder">
 						<source>Folder</source>
+						<target state="translated">Папка</target>
 					</trans-unit>
 					<trans-unit id="type">
 						<source>Type</source>
+						<target state="translated">Тип</target>
 					</trans-unit>
 				</group>
 				<group id="status">
 					<group id="menu">
 						<trans-unit id="error">
 							<source>Error</source>
+							<target state="translated">Грешки</target>
 						</trans-unit>
 						<trans-unit id="warning">
 							<source>Warning</source>
+							<target state="translated">Внимание</target>
 						</trans-unit>
 						<trans-unit id="info">
 							<source>Information</source>
+							<target state="translated">Информация</target>
 						</trans-unit>
 						<trans-unit id="clear">
 							<source>Clear</source>
+							<target state="translated">Изчистване</target>
 						</trans-unit>
 					</group>
 					<trans-unit id="name">
 						<source>Status</source>
+						<target state="translated">Състояние</target>
 					</trans-unit>
 					<trans-unit id="level">
 						<source>Level</source>
+						<target state="translated">Ниво</target>
 					</trans-unit>
 					<trans-unit id="description">
 						<source>Description</source>
+						<target state="translated">Описание</target>
 					</trans-unit>
 				</group>
 				<group id="message">
 					<trans-unit id="error">
 						<source>Error</source>
+						<target state="translated">Грешки</target>
 					</trans-unit>
 					<trans-unit id="warning">
 						<source>Warning</source>
+						<target state="translated">Внимание</target>
 					</trans-unit>
 					<trans-unit id="info">
 						<source>Information</source>
+						<target state="translated">Информация</target>
 					</trans-unit>
 					<trans-unit id="positive">
 						<source>positive</source>
+						<target state="translated">положително</target>
 					</trans-unit>
 					<trans-unit id="non_negative">
 						<source>non-negative</source>
+						<target state="translated">неотрицателно</target>
 					</trans-unit>
 					<trans-unit id="non_zero">
 						<source>non-zero</source>
+						<target state="translated">ненулево</target>
 					</trans-unit>
 					<trans-unit id="invalid_float">
 						<source>This value must be a {0}floating-point number.</source>
+						<target state="translated">Тази стойност трябва да бъде {0} число с плаваща запетая.</target>
 					</trans-unit>
 					<trans-unit id="invalid_color">
 						<source>Invalid HEX color</source>
+						<target state="translated">Невалиден HEX цвят</target>
 					</trans-unit>
 					<trans-unit id="number_exist">
 						<source>The specified number is already set.</source>
+						<target state="translated">Посоченият номер вече е зададен.</target>
 					</trans-unit>
 					<trans-unit id="mustbe_greater_than">
 						<source>Max must be greater than or equal to Min.</source>
+						<target state="translated">Максимумът трябва да бъде по-голям или равен на минимума.</target>
 					</trans-unit>
 					<trans-unit id="mustbe_less_than">
 						<source>Min must be less than the Max.</source>
+						<target state="translated">Минимумът трябва да бъде по-малък от максимума.</target>
 					</trans-unit>
 					<trans-unit id="file_not_exist">
 						<source>The specified file does not exist.</source>
+						<target state="translated">Посоченият файл не съществува.</target>
 					</trans-unit>
 					<trans-unit id="folder_not_exist">
 						<source>The specified folder does not exist.</source>
+						<target state="translated">Посочената папка не съществува.</target>
 					</trans-unit>
 					<trans-unit id="filename_invalid_chars">
 						<source>The file name contains invalid characters.</source>
+						<target state="translated">Името на файла съдържа невалидни знаци.</target>
 					</trans-unit>
 					<trans-unit id="select_train_folder">
 						<source>Select the train folder...</source>
+						<target state="translated">Избиране на папката на влака...</target>
 					</trans-unit>
 				</group>
 			</group>
